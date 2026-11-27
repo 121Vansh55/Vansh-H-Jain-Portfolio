@@ -86,7 +86,7 @@ if(!reduceMotion&&"IntersectionObserver" in window){
       const r=el.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;
       const f=Number(el.dataset.parallax)||.04,center=(r.top+r.height/2-vh/2)/(vh/2);
       const y=Math.max(-12,Math.min(12,-center*18*f/.1));
-      el.style.transform="translate3d(0,"+y.toFixed(1)+"px,0)";
+      el.style.setProperty("--parallax-y",y.toFixed(1)+"px");
     });depthPending=false;
   };
   const requestDepth=()=>{if(!depthPending){depthPending=true;requestAnimationFrame(updateDepth);}};
@@ -114,6 +114,7 @@ if(!reduceMotion&&"IntersectionObserver" in window){
       const step=cards[0].getBoundingClientRect().width+13,current=Math.min(cards.length-1,Math.max(0,Math.round(viewport.scrollLeft/step)));
       if(counter)counter.innerHTML=String(current+1).padStart(2,"0")+" <i>/</i> "+String(cards.length).padStart(2,"0");
       if(fill)fill.style.width=(current/(cards.length-1)*100).toFixed(2)+"%";
+      cards.forEach((card,i)=>card.classList.toggle("is-active",i===current));
     };
     viewport.addEventListener("scroll",updateMobile,{passive:true});updateMobile();
   }

@@ -287,7 +287,7 @@ body{background:var(--paper);color:var(--ink)}
 .case:after{content:"";position:absolute;left:-31px;top:55px;width:7px;height:7px;border:1px solid #719c9a;background:var(--paper);border-radius:50%}
 /* Pinned horizontal aircraft archive. */
 .aircraft-section{padding-bottom:0;overflow:clip}
-.aircraft-scroll-space{height:235vh;position:relative;margin:0 calc((var(--max) - 100vw)/2);width:100vw}
+.aircraft-scroll-space{height:235vh;position:relative;margin:0 calc((100% - 100vw)/2);width:100vw}
 .aircraft-stage{height:calc(100svh - 78px);min-height:590px;position:sticky;top:78px;display:flex;flex-direction:column;justify-content:center;padding:18px max(calc((100vw - var(--max))/2),26px) 20px;overflow:hidden}
 .aircraft-stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#325e790b 1px,transparent 1px),linear-gradient(90deg,#325e790b 1px,transparent 1px);background-size:36px 36px;pointer-events:none}
 .aircraft-stage-top,.aircraft-stage-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:2;color:#758586;font:8px "DM Mono",monospace;letter-spacing:.14em}
@@ -296,9 +296,9 @@ body{background:var(--paper);color:var(--ink)}
 .aircraft-stage-top strong i{font-style:normal;color:#9eaaa5;padding:0 7px}
 .aircraft-track-viewport{width:100%;overflow:visible;position:relative;z-index:1}
 .aircraft-list{display:flex;gap:18px;border:0;width:max-content;will-change:transform;transform:translate3d(0,0,0)}
-.aircraft-list article{position:relative;flex:0 0 clamp(340px,57vw,690px);width:clamp(340px,57vw,690px);height:min(66vh,590px);min-height:470px;padding:0 23px 22px;background:#fbfaf4;border:1px solid #ccd7d0;box-shadow:0 18px 44px #19364713;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden;transition:background .35s,box-shadow .45s,transform .45s}
+.aircraft-list article{position:relative;flex:0 0 clamp(340px,57vw,690px);width:clamp(340px,57vw,690px);height:min(66vh,590px);min-height:470px;padding:0 23px 22px;background:#fbfaf4;border:1px solid #ccd7d0;box-shadow:0 18px 44px #19364713;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden;opacity:.78;transition:background .35s,box-shadow .45s,transform .45s,opacity .45s}
 .aircraft-list article:hover{background:#fffdf8;box-shadow:0 28px 60px #19364720;transform:translateY(-7px)}
-.aircraft-list article.aircraft-current{background:#e4ede6;border-color:#9fb8b1}
+.aircraft-list article.aircraft-current{background:#e4ede6;border-color:#9fb8b1}\n.aircraft-list article.is-active{opacity:1;transform:scale(1);box-shadow:0 26px 55px #19364720}
 .aircraft-art{height:29vh;min-height:195px;width:calc(100% + 46px);margin:0 -23px 19px;background-image:url("../assets/project-montage.svg");background-repeat:no-repeat;background-size:300% 200%;position:relative;overflow:hidden;background-color:#e8eee8}
 .aircraft-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(19,44,57,.13));pointer-events:none}
 .aircraft-art span{position:absolute;top:13px;left:17px;z-index:1;padding:6px 8px;background:#f5f1e8e8;color:#416777;font:8px "DM Mono",monospace;letter-spacing:.12em}
@@ -307,7 +307,7 @@ body{background:var(--paper);color:var(--ink)}
 .art-athena{background-position:50% 0}
 .art-vayu{background-position:0 0}
 .art-alpha{background-position:0 100%}
-.art-theia{background-position:100% 100%}
+.art-theia{background-image:linear-gradient(150deg,transparent 49.7%,#285f8b55 49.9%,#285f8b55 50.2%,transparent 50.4%),linear-gradient(90deg,transparent 49.7%,#719c9a55 49.9%,#719c9a55 50.2%,transparent 50.4%);background-size:100% 100%,100% 100%;background-color:#e9eee7}
 .aircraft-list .aircraft-year{font-size:8px;color:#6c8585;margin:0 0 6px}
 .aircraft-list h3{font-size:clamp(28px,3vw,39px);margin:0 0 8px}
 .aircraft-list p{font-size:12px;max-width:480px;line-height:1.7;margin:0 0 18px}
@@ -386,3 +386,8 @@ body{background:var(--paper);color:var(--ink)}
  .aircraft-scroll-space{height:auto}.aircraft-stage{position:relative;top:auto;height:auto;min-height:0}.aircraft-list{transform:none!important}
  .research-card,.detail-group,.skill-pills span{transition:none!important}
 }
+
+/* Keep scroll depth and hover scale composable. */
+[data-parallax]{transform:translate3d(0,var(--parallax-y,0px),0)}
+.research-card:hover .research-art img{transform:translate3d(0,calc(var(--parallax-y,0px) - 5px),0) scale(1.08)}
+@media(max-width:760px){.aircraft-list article{opacity:1}}
