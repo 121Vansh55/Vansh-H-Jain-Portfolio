@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-label="Explanatory schematic of a wingtip pylon adapter with sliding T-groove and bottle restraints">
+<defs><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dce5df"/></pattern></defs><rect width="1000" height="650" fill="#f2f5f1"/><rect width="1000" height="650" fill="url(#p)"/>
+<g font-family="monospace" fill="#5c7b80" letter-spacing="2"><text x="55" y="62" font-size="20">ATHENA / WINGTIP PAYLOAD ADAPTER</text><text x="55" y="91" font-size="13">SLIDING T-GROOVE INTERFACE · QUICK GROUND HANDLING</text></g>
+<g transform="translate(0,15)">
+<path d="M80 300H900V365H80Z" fill="#dbe4df" stroke="#294d5b" stroke-width="5"/><path d="M160 300V270H820V300" fill="none" stroke="#547a83" stroke-width="5"/>
+<path d="M290 270V245H700V270" fill="none" stroke="#294d5b" stroke-width="10"/>
+<path d="M350 245V195H640V245" fill="#b8cbc4" stroke="#294d5b" stroke-width="5"/>
+<path d="M390 195V130H600V195" fill="#d4e0da" stroke="#294d5b" stroke-width="5"/>
+<path d="M450 130H540V110H450Z" fill="#5b969b" stroke="#294d5b" stroke-width="4"/>
+<path d="M420 115V75H570V115" fill="none" stroke="#294d5b" stroke-width="5"/>
+<rect x="443" y="75" width="104" height="24" rx="4" fill="#a9bdb6" stroke="#294d5b" stroke-width="4"/>
+<g fill="none" stroke="#5b969b" stroke-width="6"><path d="M350 170Q300 120 345 80"/><path d="M640 170Q690 120 645 80"/></g>
+<g fill="none" stroke="#294d5b" stroke-width="4"><path d="M250 370V440H750V370"/><path d="M270 440V475M730 440V475"/></g>
+</g>
+<g fill="none" stroke="#5b8a8c" stroke-width="2"><path d="M460 95L230 150H95M590 175L820 120H920M580 305L820 430H930"/></g>
+<g font-family="monospace" font-size="16" fill="#365967"><text x="95" y="138">SLIDING T-CHANNEL</text><text x="760" y="102">FASTENER / STOP</text><text x="790" y="460">WINGTIP INTERFACE</text></g>
+<g transform="translate(55,520)" font-family="monospace" font-size="13" fill="#71878a"><text x="0" y="0">RESTRAINT</text><path d="M130 -5H175" stroke="#5b969b" stroke-width="6"/><text x="190" y="0">VELCRO BELT</text><path d="M365 -5H410" stroke="#294d5b" stroke-width="6"/><text x="425" y="0">3D-PRINTED ADAPTER</text></g>
+</svg>

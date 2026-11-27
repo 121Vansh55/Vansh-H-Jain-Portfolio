@@ -1,0 +1,37 @@
+name: Deploy portfolio review preview
+
+on:
+  push:
+    branches: [redesign-preview]
+    paths:
+      - "preview/**"
+      - ".github/workflows/preview-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: https://121vansh55.github.io/Vansh-H-Jain-Portfolio/preview/
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy preview
+        id: deployment
+        uses: actions/deploy-pages@v4
