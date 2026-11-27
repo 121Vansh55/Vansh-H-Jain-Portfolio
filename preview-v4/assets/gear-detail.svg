@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="Explanatory schematic of layered composite aircraft landing gear">
+<defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#dce5df" stroke-width="1"/></pattern><linearGradient id="leg" x2="1" y2="1"><stop stop-color="#78969a"/><stop offset="1" stop-color="#284f60"/></linearGradient></defs>
+<rect width="1200" height="620" fill="#f0f4f0"/><rect width="1200" height="620" fill="url(#g)"/>
+<g fill="none" stroke="#b8c9c1" stroke-width="2"><path d="M70 105H1125M70 505H1125M180 75V535M1020 75V535"/><path d="M180 90v-24m840 24v-24M180 77H1020"/><path d="M180 525v25m840-25v25"/></g>
+<g font-family="monospace" font-size="20" fill="#648087" letter-spacing="2"><text x="75" y="70">VAYU / LANDING GEAR STUDY</text><text x="600" y="58" text-anchor="middle">COMPOSITE STRIP CONSTRUCTION · EXPLANATORY VIEW</text><text x="600" y="555" text-anchor="middle">LAYERED MULTIDIRECTIONAL CARBON-FIBRE ELEMENTS</text></g>
+<g transform="translate(0,15)">
+<path d="M485 145H715L690 210H510Z" fill="#d6e1dc" stroke="#284e5d" stroke-width="5"/>
+<path d="M516 210Q450 275 410 435L390 455M544 210Q488 286 450 445L432 465M656 210Q712 286 750 445L768 465M684 210Q750 275 790 435L810 455" fill="none" stroke="#1f4859" stroke-width="15" stroke-linecap="round"/>
+<path d="M516 210Q450 275 410 435M544 210Q488 286 450 445M656 210Q712 286 750 445M684 210Q750 275 790 435" fill="none" stroke="#85a2a2" stroke-width="5" stroke-linecap="round"/>
+<path d="M390 455H432M768 465H810" stroke="#203f4c" stroke-width="12" stroke-linecap="round"/>
+<circle cx="410" cy="470" r="31" fill="#e6ece8" stroke="#203f4c" stroke-width="8"/><circle cx="789" cy="480" r="31" fill="#e6ece8" stroke="#203f4c" stroke-width="8"/>
+<path d="M485 164L420 280M715 164L780 280" stroke="#5b969b" stroke-width="3" stroke-dasharray="8 8"/>
+</g>
+<g fill="none" stroke="#56858c" stroke-width="2"><path d="M360 180L230 130H120M835 195L970 128H1080M790 360L960 395H1080"/><circle cx="360" cy="180" r="5" fill="#56858c"/><circle cx="835" cy="195" r="5" fill="#56858c"/><circle cx="790" cy="360" r="5" fill="#56858c"/></g>
+<g font-family="monospace" font-size="18" fill="#365967"><text x="120" y="115">MOUNTING PLATE</text><text x="960" y="111">STRIP LAMINATE</text><text x="960" y="424">AXLE / WHEEL INTERFACE</text></g>
+<g stroke="#8da9a5" stroke-width="2" fill="none"><path d="M180 77l0-14m840 14v-14M180 77H1020"/><path d="M180 68l12-5v10zM1020 68l-12-5v10z" fill="#8da9a5"/></g>
+</svg>

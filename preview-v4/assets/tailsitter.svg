@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Team-level conceptual tail-sitter eVTOL arrangement showing central fuselage and four rotor arms">
+<defs><pattern id="t" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#dce5df"/></pattern></defs><rect width="1000" height="620" fill="#f2f5f1"/><rect width="1000" height="620" fill="url(#t)"/>
+<text x="52" y="54" font-family="monospace" font-size="20" fill="#5c7b80" letter-spacing="2">NOVEL TAIL-SITTER eVTOL / TEAM CONCEPT</text>
+<g transform="translate(500,315)">
+<path d="M-70 -150L-70 145Q0 190 70 145L70 -150Q0 -210 -70 -150Z" fill="#d5e0da" stroke="#294d5b" stroke-width="5"/>
+<path d="M-70 -25L-260 -200L-285 -180L-110 30M70 -25L260 -200L285 -180L110 30M-70 25L-260 200L-285 180L-110 -30M70 25L260 200L285 180L110 -30" fill="#c5d5ce" stroke="#294d5b" stroke-width="5"/>
+<g fill="#e4ebe6" stroke="#294d5b" stroke-width="5"><circle cx="-270" cy="-190" r="29"/><circle cx="270" cy="-190" r="29"/><circle cx="-270" cy="190" r="29"/><circle cx="270" cy="190" r="29"/></g>
+<g stroke="#5b969b" stroke-width="4"><path d="M-315 -190H-225M-270 -235V-145M225 -190H315M270 -235V-145M-315 190H-225M-270 145V235M225 190H315M270 145V235"/></g>
+<path d="M-95 -20H95M-95 20H95" stroke="#5b969b" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M0 -210V-270M0 190V260" stroke="#8ba8a1" stroke-width="2" stroke-dasharray="7 6"/>
+</g>
+<g font-family="monospace" font-size="16" fill="#365967"><text x="500" y="94" text-anchor="middle">FUSELAGE / AVIONICS BAY</text><text x="500" y="595" text-anchor="middle">PRELIMINARY CONFIGURATION · TEAM-LEVEL CONCEPT</text></g>
+</svg>
