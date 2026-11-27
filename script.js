@@ -43,3 +43,40 @@ document.querySelectorAll(".project-media img,.other-projects-media img").forEac
 if(closeButton)closeButton.addEventListener("click",closeLightbox);
 if(lightbox)lightbox.addEventListener("click",e=>{if(e.target===lightbox)closeLightbox();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeLightbox();});
+
+// Portfolio motion layer: gentle reveals, scroll progress, and reduced-motion support.
+(function(){
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const progress = document.createElement("div");
+  progress.id = "scrollProgress";
+  progress.setAttribute("aria-hidden", "true");
+  document.body.prepend(progress);
+
+  const updateProgress = () => {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = maxScroll > 0 ? window.scrollY / maxScroll : 0;
+    progress.style.transform = "scaleX(" + Math.max(0, Math.min(1, ratio)) + ")";
+  };
+  window.addEventListener("scroll", updateProgress, { passive: true });
+  window.addEventListener("resize", updateProgress);
+  updateProgress();
+
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    const revealTargets = document.querySelectorAll(
+      ".hero-copy, .hero-visual, .proof-item, .section-heading, .project-feature, .programme-card, .process-step, .mini-project, .taildragger-note, .about-copy, .about-details, .contact-section > *"
+    );
+    revealTargets.forEach((node, index) => {
+      node.classList.add("reveal-item");
+      node.style.transitionDelay = (Math.min(index % 4, 3) * 70) + "ms";
+    });
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    revealTargets.forEach(node => observer.observe(node));
+  }
+})();
