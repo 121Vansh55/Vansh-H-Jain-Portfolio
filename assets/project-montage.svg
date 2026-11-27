@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Technical engineering illustrations for six portfolio project groups">
 <defs>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dce4e7" stroke-width="1"/></pattern>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e1e8ef" stroke-width="1"/></pattern>
  <style>
- .bg{fill:#eef3f3}.grid{fill:url(#grid)}.frame{fill:none;stroke:#cbd7dc;stroke-width:2}
+ .bg{fill:#f4f7fa}.grid{fill:url(#grid)}.frame{fill:none;stroke:#cfdae4;stroke-width:2}
  .line{fill:none;stroke:#173047;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
- .thin{fill:none;stroke:#537286;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
- .accent{fill:none;stroke:#168f88;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
- .amber{fill:none;stroke:#d58b43;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+ .thin{fill:none;stroke:#536f88;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+ .accent{fill:none;stroke:#245b85;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+ .amber{fill:none;stroke:#786f9b;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
  .solid{fill:#d9e5e6;stroke:#173047;stroke-width:4}
- .dark{fill:#173047}.mint{fill:#bde6df;stroke:#168f88;stroke-width:4}
- .label{font:700 15px 'Arial',sans-serif;letter-spacing:2px;fill:#16827d}
+ .dark{fill:#173047}.mint{fill:#dbe7f0;stroke:#245b85;stroke-width:4}
+ .label{font:700 15px 'Arial',sans-serif;letter-spacing:2px;fill:#245b85}
  .small{font:12px 'Arial',sans-serif;letter-spacing:1px;fill:#607688}
  </style>
 </defs>
