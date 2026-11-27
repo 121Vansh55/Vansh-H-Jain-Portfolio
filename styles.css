@@ -9,3 +9,202 @@
 @media(max-width:700px){.site-header{height:66px}.nav-wrap{width:calc(100% - 34px)}.menu-toggle{display:block}.site-nav{display:none;position:absolute;top:65px;left:0;right:0;padding:16px 22px 22px;background:#fbfcfc;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}.site-nav.open{display:flex}.hero-grid{width:calc(100% - 38px);display:flex;flex-direction:column;align-items:stretch;padding:65px 0 50px;gap:35px}.hero h1{font-size:clamp(43px,11vw,62px)}.hero-lede{font-size:14px}.hero-skills{margin-top:34px}.hero-visual{margin:0 0 10px 20px;padding:0 0 28px}.hero-image-frame img{height:290px}.hero-stamp{left:-25px;top:55px;width:100px;height:100px}.hero-stamp strong{font-size:22px}.stamp-top,.stamp-bottom{font-size:7px}.hero-note{left:-16px}.hero-bottom{width:calc(100% - 38px);gap:10px;flex-wrap:wrap;font-size:8px}.hero-bottom span:nth-child(2){display:none}.proof-strip{padding:22px 19px;grid-template-columns:1fr 1fr;gap:15px 0}.proof-item{padding:0 9px;gap:9px}.proof-item strong{font-size:30px}.proof-item>span{font-size:9px}.section{padding:65px 19px}.section-heading{display:block;margin-bottom:26px}.section-intro{margin-top:16px;font-size:13px}.project-feature{grid-template-columns:1fr;gap:25px;padding:36px 0 40px}.project-feature.reverse .project-copy,.project-feature.reverse .project-media{order:initial}.project-copy h3{font-size:29px}.project-summary{font-size:13px}.contribution-box{padding:15px}.contribution-box ul{font-size:11px}.result-line{display:block}.result-line span{display:block;margin-top:6px}.project-media img{border-width:5px}.engineering-section{padding:68px 19px}.engineering-head{grid-template-columns:1fr;gap:16px;margin-bottom:28px}.other-projects{grid-template-columns:1fr}.other-projects-media{position:static}.other-projects-copy{grid-template-columns:1fr}.mini-project{padding:19px 0}.taildragger-note{grid-template-columns:1fr;gap:15px}.taildragger-mark{height:70px}.about-section{padding:66px 19px;grid-template-columns:1fr;gap:35px}.about-details{grid-template-columns:1fr 1fr;gap:18px}.contact-section{padding:60px 19px 0}.contact-actions{gap:17px;margin-bottom:50px}.contact-bottom{flex-direction:column;gap:10px}.site-footer{padding:17px 19px}.lightbox{padding:15px}.lightbox-close{right:12px;top:5px}}
 @media(max-width:420px){.about-details{grid-template-columns:1fr}.hero-actions{gap:18px}.button{padding:13px 15px}.timeline-results{grid-template-columns:1fr 1fr}.proof-item{align-items:flex-start;flex-direction:column;gap:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* -------------------------------------------------------------------------
+   AEROSPACE MINIMAL / AEROTECH / IMMERSIVE ENGINEERING SHOWCASE
+   Theme refinement layer: preserves the original responsive layout and
+   components while moving the identity to a light, steel-blue palette.
+   ------------------------------------------------------------------------- */
+:root{
+  --ink:#1b2a39;
+  --navy:#18334d;
+  --navy2:#244968;
+  --muted:#66798a;
+  --line:#dce5ed;
+  --paper:#ffffff;
+  --white:#ffffff;
+  --aqua:#245b85;
+  --aqua-dark:#1c4d73;
+  --amber:#786f9b;
+  --steel:#245b85;
+  --steel-soft:#e9f0f6;
+  --cool:#f4f7fa;
+  --violet:#786f9b;
+  --max:1200px;
+}
+html{scroll-padding-top:84px}
+body{background:#fff;color:var(--ink)}
+.site-header{background:rgba(255,255,255,.94);border-bottom-color:#e7edf2}
+.brand-mark{background:transparent;border:1px solid #cbd9e5;color:var(--steel);border-radius:0;font-family:Georgia,serif;font-size:19px}
+.brand-mark span{color:var(--steel)}
+.brand-name{letter-spacing:.12em;text-transform:uppercase;font:700 10px "DM Mono",monospace;color:#516274}
+.site-nav{color:#28394a;gap:30px}
+.site-nav a:hover,.text-link:hover{color:var(--steel)}
+.nav-contact{border-color:#b9cad9;border-radius:2px;color:var(--steel)}
+.nav-contact span{color:var(--steel)}
+.menu-toggle span{background:var(--steel)}
+
+.hero{
+  background-color:#fbfcfd;color:var(--ink);
+  background-image:linear-gradient(#245b8509 1px,transparent 1px),linear-gradient(90deg,#245b8509 1px,transparent 1px);
+  background-size:40px 40px;
+}
+.hero:after{border-color:#b7c9d8;box-shadow:0 0 0 70px #245b8508,0 0 0 140px #245b8505}
+.hero-grid{min-height:625px;padding:68px 0 58px;grid-template-columns:.92fr 1.08fr;gap:48px}
+.eyebrow{color:var(--steel);font-size:10px}
+.eyebrow-dot{background:var(--steel);box-shadow:0 0 0 5px #245b8517}
+.hero h1{color:#1c2732;font:800 clamp(48px,6vw,82px)/.98 Manrope,sans-serif;letter-spacing:-.065em;margin:24px 0 12px}
+.hero-specialism{font:italic 500 clamp(18px,2.2vw,27px)/1.3 "DM Sans",sans-serif;color:#33475a;margin:0 0 22px}
+.hero-specialism span{color:var(--steel);font-style:normal;padding:0 5px}
+.hero-lede{max-width:570px;color:#4c5c6c;font-size:15px;line-height:1.85}
+.button-primary{background:var(--steel);color:#fff;border:1px solid var(--steel);border-radius:2px}
+.button-primary:hover{background:#1b4c73;color:#fff}
+.text-link{color:#2d4051}
+.text-link span{color:var(--steel)}
+.hero-skills{gap:11px;margin-top:42px;color:#5b6d7e;font:9px "DM Mono",monospace;letter-spacing:.04em}
+.hero-skills i{background:var(--steel)}
+.hero-visual{padding:6px 0 32px 10px}
+.hero-image-frame{padding:0;border:1px solid #c5d3df;background:#fff;transform:none;box-shadow:0 22px 50px #203b501b;position:relative}
+.hero-image-frame:before{content:"";position:absolute;inset:-13px 13px 13px -13px;border:1px solid #245b852e;pointer-events:none}
+.hero-image-frame img{height:390px;object-fit:cover;object-position:center 48%}
+.image-index{left:0;right:0;bottom:0;background:#18334de8;color:#edf4f9;padding:12px 15px}
+.hero-stamp{left:-34px;top:73px;width:105px;height:105px;background:var(--steel);color:white;transform:rotate(-7deg);box-shadow:0 12px 25px #173a5629}
+.hero-note{left:-15px;bottom:0;color:#52687a}
+.note-line{background:var(--steel)}
+.hero-bottom{border-top-color:#d9e3eb;color:#6b7b8b}
+.hero-bottom a{color:var(--steel)}
+.proof-strip{background:#fff;border-bottom:1px solid var(--line);padding-top:22px;padding-bottom:22px}
+.proof-intro{color:#24384a}
+.proof-intro span{color:#78899a}
+.proof-item{border-left-color:#e0e8ef}
+.proof-item strong{color:var(--steel)}
+.proof-item>span{color:#68798a}
+.section{background:#fff}
+.work-section{background:#fff}
+.section h2,.section-heading h2{color:#1d2b39}
+.dark-eyebrow{color:var(--steel)}
+.section-intro{color:#607183}
+.project-feature{border-bottom-color:#dfe7ed}
+.project-copy h3{color:#1e2e3d}
+.project-copy h3 span,.project-number{color:var(--steel)}
+.status-pill{border-radius:2px;border-color:#d3dfe8;color:#627487;background:#fff}
+.status-pill.live{border-color:#b9cddd;color:var(--steel);background:#eef4f8}
+.contribution-box{background:#f8fafc;border-color:#dce5ed;border-left-color:var(--steel)}
+.micro-label{color:var(--steel)}
+.contribution-box ul{color:#536577}
+.contribution-box b{color:#223b50}
+.tag-row span{border-color:#d0dce6;color:#47647d;background:#f9fbfd;border-radius:2px}
+.result-line{border-top-color:#e0e7ed}
+.result-line strong{color:var(--steel)}
+.result-line span{color:#728294}
+.project-media{background:#f3f6f9;box-shadow:0 18px 38px #173a560f;border:1px solid #dce5ed}
+.media-caption{color:#6d7e8f}
+.section-divider{color:#708193}
+.section-divider>span:first-child{color:var(--steel)}
+.divider-line{background:#dce5ed}
+.timeline-results>div{border-color:#dce5ed;background:#fff}
+.timeline-results span,.timeline-results small{color:#78899a}
+.timeline-results strong{color:var(--steel)}
+.small-note{color:#77899a}
+
+/* A six-aircraft overview makes the breadth of Team ARCIS experience visible. */
+.programme-section{padding:78px max(calc((100% - var(--max))/2),26px) 82px;background:#f4f7fa;border-top:1px solid #e1e8ef;border-bottom:1px solid #e1e8ef}
+.programme-heading{display:flex;justify-content:space-between;align-items:end;gap:36px;margin-bottom:30px}
+.programme-heading h2{font:800 clamp(30px,3.6vw,44px)/1.08 Manrope;letter-spacing:-.05em;color:#1d2b39;margin:12px 0 0;max-width:680px}
+.programme-heading>p{max-width:405px;color:#657789;font-size:13px;line-height:1.75;margin:0 0 3px}
+.programme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.programme-card{position:relative;min-height:212px;padding:19px 19px 18px;background:#fff;border:1px solid #dce5ed;box-shadow:0 7px 18px #173a5608;display:flex;flex-direction:column;align-items:flex-start}
+.programme-card.featured{border-color:#9bb5ca;background:#f7fafc}
+.programme-code{font:9px "DM Mono",monospace;letter-spacing:.12em;color:var(--steel)}
+.programme-card h3{font:800 24px/1.15 Manrope;letter-spacing:-.04em;color:#1e2e3d;margin:13px 0 2px}
+.programme-card p{font-size:11px;color:#778899;margin:0 0 12px}
+.programme-card strong{font:700 11px Manrope;color:var(--steel);margin-bottom:7px}
+.programme-card small{font-size:11px;line-height:1.6;color:#657789;margin-bottom:13px}
+.programme-card>b{font:600 9px "DM Mono",monospace;color:#445c70;margin-top:auto;padding-top:10px;border-top:1px solid #e5ebf0;width:100%}
+
+/* Research and innovation: light technical canvas, dark type, crisp modular cards. */
+.engineering-section{background:#eef3f7;color:var(--ink);padding-top:82px;padding-bottom:82px}
+.engineering-head{grid-template-columns:1fr .78fr;margin-bottom:32px}
+.engineering-head h2{color:#1d2b39}
+.engineering-head h2 em{color:var(--steel)}
+.engineering-head>p{color:#617386}
+.process-ribbon{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:0 0 42px}
+.process-step{min-height:110px;padding:14px 13px;background:#fff;border:1px solid #dbe5ed;display:flex;flex-direction:column;align-items:flex-start}
+.process-step>span{font:9px "DM Mono",monospace;color:#8b9cac}
+.process-step strong{font:700 13px Manrope;color:var(--steel);margin:11px 0 4px}
+.process-step small{font-size:10px;line-height:1.45;color:#728395}
+.other-projects{grid-template-columns:.72fr 1.28fr;gap:32px}
+.other-projects-media{top:104px}
+.other-projects-media img{border-color:#d1dde7;box-shadow:0 18px 35px #18334d12}
+.other-projects-copy{gap:10px 14px}
+.mini-project{background:#fff;border:1px solid #dce5ed;padding:18px 18px 20px;min-height:220px}
+.mini-project h3{color:#1e2e3d;font-size:19px}
+.mini-project p{color:#627486}
+.mini-top{color:var(--steel)}
+.mini-project .tag-row span{color:#50677b;border-color:#d7e1e9;background:#f7fafc}
+.taildragger-note{border-top-color:#d8e2ea}
+.taildragger-mark{border-color:#aabed0;color:var(--steel);background:#f8fafc}
+.taildragger-note h3{color:#1e2e3d}
+.taildragger-note p:last-child{color:#627486}
+
+/* Professional profile and contact close. */
+.about-section{background:#fff}
+.about-copy h2{color:#1d2b39}
+.about-lede{color:#41576b}
+.about-copy>p:not(.eyebrow):not(.about-lede){color:#697c8e}
+.about-education{border-top-color:#dfe7ed}
+.about-education strong{color:#21394f}
+.about-education span:not(.micro-label){color:#718395}
+.detail-block{border-top-color:#dce5ed}
+.detail-block strong{color:#20374b}
+.detail-block p{color:#6a7d8f}
+.skill-list span{background:#eef3f7;color:#435e75;border-radius:2px}
+.contact-section{background:#142d45}
+.contact-section:after{border-color:#44627c;box-shadow:0 0 0 65px #245b851f,0 0 0 130px #245b8510}
+.contact-mark span{color:#a8c1d5}
+.contact-section h2 em{color:#9abbd5}
+.contact-lede{color:#c0ccd7}
+.button-light{background:#fff;color:var(--steel);border:1px solid #fff;border-radius:2px}
+.button-light:hover{background:#edf3f8}
+.contact-secondary{color:#dce6ee}
+.contact-secondary:hover{color:#a8c5dd}
+.contact-bottom{border-top-color:#ffffff2b;color:#a1b2c2}
+.site-footer{background:#10263b;color:#9aabba}
+.site-footer a{color:#c3d5e3}
+
+/* Purposeful motion: small reveals and no motion when the user asks for it. */
+.reveal-item{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+.reveal-item.is-visible{opacity:1;transform:translateY(0)}
+#scrollProgress{position:fixed;left:0;top:0;width:100%;height:3px;transform:scaleX(0);transform-origin:left center;background:var(--steel);z-index:80;pointer-events:none}
+@media(max-width:950px){
+ .hero-grid{grid-template-columns:.95fr 1.05fr}
+ .programme-grid{grid-template-columns:repeat(2,1fr)}
+ .process-ribbon{grid-template-columns:repeat(3,1fr)}
+ .other-projects{grid-template-columns:.65fr 1.35fr}
+}
+@media(max-width:700px){
+ .hero-grid{display:flex;flex-direction:column;align-items:stretch}
+ .hero h1{font-size:clamp(48px,12vw,70px)}
+ .hero-specialism{font-size:20px}
+ .hero-image-frame img{height:285px}
+ .hero-stamp{left:-20px;top:45px}
+ .hero-skills{margin-top:30px}
+ .programme-section{padding:62px 19px}
+ .programme-heading{display:block}
+ .programme-heading>p{margin-top:15px}
+ .programme-grid{grid-template-columns:1fr 1fr}
+ .programme-card{min-height:205px;padding:15px}
+ .process-ribbon{grid-template-columns:repeat(2,1fr);margin-bottom:28px}
+ .engineering-head{grid-template-columns:1fr}
+ .other-projects{grid-template-columns:1fr}
+ .other-projects-media{position:static}
+ .other-projects-copy{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+ .programme-grid{grid-template-columns:1fr}
+ .programme-card{min-height:0}
+ .process-step{min-height:100px}
+}
+@media(prefers-reduced-motion:reduce){
+ .reveal-item{opacity:1!important;transform:none!important;transition:none!important}
+}
