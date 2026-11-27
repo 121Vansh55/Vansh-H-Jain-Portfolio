@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Technical engineering illustrations for six portfolio project groups">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dce4e7" stroke-width="1"/></pattern>
+ <style>
+ .bg{fill:#eef3f3}.grid{fill:url(#grid)}.frame{fill:none;stroke:#cbd7dc;stroke-width:2}
+ .line{fill:none;stroke:#173047;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+ .thin{fill:none;stroke:#537286;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+ .accent{fill:none;stroke:#168f88;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+ .amber{fill:none;stroke:#d58b43;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+ .solid{fill:#d9e5e6;stroke:#173047;stroke-width:4}
+ .dark{fill:#173047}.mint{fill:#bde6df;stroke:#168f88;stroke-width:4}
+ .label{font:700 15px 'Arial',sans-serif;letter-spacing:2px;fill:#16827d}
+ .small{font:12px 'Arial',sans-serif;letter-spacing:1px;fill:#607688}
+ </style>
+</defs>
+<!-- six artboards -->
+<g transform="translate(0,0)">
+ <rect class="bg" width="400" height="240"/><rect class="grid" width="400" height="240"/><rect class="frame" x="12" y="12" width="376" height="216"/>
+ <text class="label" x="28" y="37">VAYU / LANDING GEAR</text><text class="small" x="28" y="56">AIRCRAFT INTEGRATION</text>
+ <path class="line" d="M46 123H355M196 123L168 173H221L196 123Z"/>
+ <path class="line" d="M196 78L185 123L196 167L207 123Z"/><path class="thin" d="M185 123H207M196 78V167"/>
+ <path class="line" d="M196 168L175 194M196 168L217 194"/><path class="thin" d="M175 194H217"/>
+ <path class="accent" d="M82 123V161M310 123V161"/><path class="line" d="M82 161L69 180M310 161L323 180"/>
+ <circle class="solid" cx="69" cy="184" r="12"/><circle class="solid" cx="323" cy="184" r="12"/>
+ <path class="amber" d="M196 167V199"/><text class="small" x="28" y="215">SHEET METAL → COMPOSITE GEAR</text>
+</g>
+<g transform="translate(400,0)">
+ <rect class="bg" width="400" height="240"/><rect class="grid" width="400" height="240"/><rect class="frame" x="12" y="12" width="376" height="216"/>
+ <text class="label" x="28" y="37">ATHENA / PAYLOAD SYSTEMS</text><text class="small" x="28" y="56">RETENTION · RELEASE · PYLON</text>
+ <path class="line" d="M53 87H347M200 87V171"/><path class="thin" d="M58 99H342"/>
+ <rect class="solid" x="84" y="96" width="72" height="38" rx="5"/><rect class="solid" x="244" y="96" width="72" height="38" rx="5"/>
+ <path class="accent" d="M120 134V152L147 165L160 151M280 134V152L253 165L240 151"/>
+ <circle class="mint" cx="120" cy="113" r="10"/><circle class="mint" cx="280" cy="113" r="10"/>
+ <path class="line" d="M160 151L177 172Q200 193 223 172L240 151"/><path class="amber" d="M177 172Q200 186 223 172"/>
+ <path class="thin" d="M200 65V86M188 65H212"/><text class="small" x="28" y="215">DUAL-SERVO CLAW CONCEPT</text>
+</g>
+<g transform="translate(800,0)">
+ <rect class="bg" width="400" height="240"/><rect class="grid" width="400" height="240"/><rect class="frame" x="12" y="12" width="376" height="216"/>
+ <text class="label" x="28" y="37">ACTIVA / SUSPENSION</text><text class="small" x="28" y="56">REVERSE ENGINEERING · CATIA</text>
+ <path class="line" d="M175 70L150 185M225 70L250 185"/><path class="thin" d="M175 70H225M150 185H250"/>
+ <path class="accent" d="M188 79L176 88L188 97L176 106L188 115L176 124L188 133L176 142L188 151L176 160"/>
+ <path class="line" d="M163 65H237M143 187H257"/><path class="thin" d="M175 71V57H225V71M150 185V201H250V185"/>
+ <circle class="solid" cx="200" cy="62" r="14"/><path class="amber" d="M200 76V160"/>
+ <path class="thin" d="M274 88H333M274 113H333M274 138H333"/><circle class="mint" cx="333" cy="88" r="5"/><circle class="mint" cx="333" cy="113" r="5"/>
+ <text class="small" x="28" y="215">MEASURE · MODEL · ASSEMBLE</text>
+</g>
+<g transform="translate(0,240)">
+ <rect class="bg" width="400" height="240"/><rect class="grid" width="400" height="240"/><rect class="frame" x="12" y="12" width="376" height="216"/>
+ <text class="label" x="28" y="37">ALPHA / ROTOR DIVISION</text><text class="small" x="28" y="56">LANDING GEAR · DROP MECHANISM</text>
+ <path class="line" d="M200 118L111 73M200 118L289 73M200 118L111 163M200 118L289 163"/>
+ <path class="solid" d="M168 97L200 81L232 97L232 139L200 155L168 139Z"/>
+ <circle class="mint" cx="111" cy="73" r="17"/><circle class="mint" cx="289" cy="73" r="17"/><circle class="mint" cx="111" cy="163" r="17"/><circle class="mint" cx="289" cy="163" r="17"/>
+ <path class="thin" d="M99 73H123M111 61V85M277 73H301M289 61V85M99 163H123M111 151V175M277 163H301M289 151V175"/>
+ <path class="accent" d="M184 155L169 184M216 155L231 184M169 184H231"/>
+ <path class="amber" d="M200 155V184"/><text class="small" x="28" y="215">MULTIROTOR MECHANICAL SUBSYSTEMS</text>
+</g>
+<g transform="translate(400,240)">
+ <rect class="bg" width="400" height="240"/><rect class="grid" width="400" height="240"/><rect class="frame" x="12" y="12" width="376" height="216"/>
+ <text class="label" x="28" y="37">AVALON + MARUT</text><text class="small" x="28" y="56">BUILD · ASSEMBLY · LOGISTICS</text>
+ <path class="line" d="M44 121H356"/><path class="line" d="M200 71L188 121L200 176L212 121Z"/>
+ <path class="line" d="M182 118L90 83L84 94L184 131M218 118L310 83L316 94L216 131"/>
+ <path class="line" d="M178 157L140 180L260 180L222 157"/>
+ <path class="thin" d="M88 83L66 73M312 83L334 73M140 180L132 194M260 180L268 194"/>
+ <path class="accent" d="M100 88L179 116M300 88L221 116"/><circle class="solid" cx="200" cy="121" r="13"/>
+ <text class="small" x="28" y="215">TEAM AIRCRAFT BUILD EXPERIENCE</text>
+</g>
+<g transform="translate(800,240)">
+ <rect class="bg" width="400" height="240"/><rect class="grid" width="400" height="240"/><rect class="frame" x="12" y="12" width="376" height="216"/>
+ <text class="label" x="28" y="37">ACADEMIC + ONGOING WORK</text><text class="small" x="28" y="56">ENERGY · ROCKET · eVTOL</text>
+ <path class="line" d="M75 173H181V190H75Z"/><path class="thin" d="M91 173V111H165V173"/><path class="accent" d="M94 130Q112 111 130 130T166 130"/><circle class="mint" cx="130" cy="96" r="13"/>
+ <path class="line" d="M228 72L240 91L234 156L212 185L190 156L184 91L196 72Z"/><path class="amber" d="M190 111H234M187 135H237"/><path class="thin" d="M202 185L198 202M224 185L228 202"/>
+ <path class="line" d="M260 151L310 103M260 151L310 199M260 151L210 103M260 151L210 199"/><circle class="solid" cx="260" cy="151" r="17"/><circle class="mint" cx="310" cy="103" r="9"/><circle class="mint" cx="310" cy="199" r="9"/><circle class="mint" cx="210" cy="103" r="9"/><circle class="mint" cx="210" cy="199" r="9"/>
+ <text class="small" x="28" y="215">PROTOTYPES · CONCEPTS · RESEARCH</text>
+</g>
+</svg>
