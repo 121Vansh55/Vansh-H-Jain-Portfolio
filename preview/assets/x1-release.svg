@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Explanatory schematic of a dual-servo claw retention and release mechanism">
+<defs><pattern id="x" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#dce5df"/></pattern></defs><rect width="1000" height="620" fill="#f2f5f1"/><rect width="1000" height="620" fill="url(#x)"/>
+<text x="48" y="55" font-family="monospace" font-size="20" fill="#5c7b80" letter-spacing="2">ATHENA / X-1 RETENTION & RELEASE</text>
+<g transform="translate(0,12)">
+<rect x="180" y="325" width="640" height="58" rx="4" fill="#d4dfd9" stroke="#294d5b" stroke-width="5"/>
+<rect x="230" y="286" width="540" height="36" rx="5" fill="#9bb0aa" stroke="#294d5b" stroke-width="4"/>
+<rect x="330" y="175" width="340" height="105" rx="45" fill="#e6ece8" stroke="#294d5b" stroke-width="5"/>
+<path d="M380 175V145H620V175" fill="none" stroke="#294d5b" stroke-width="5"/>
+<rect x="220" y="255" width="115" height="80" rx="8" fill="#c1d0c9" stroke="#294d5b" stroke-width="5"/>
+<rect x="665" y="255" width="115" height="80" rx="8" fill="#c1d0c9" stroke="#294d5b" stroke-width="5"/>
+<circle cx="278" cy="295" r="27" fill="#5b969b" stroke="#294d5b" stroke-width="5"/><circle cx="722" cy="295" r="27" fill="#5b969b" stroke="#294d5b" stroke-width="5"/>
+<path d="M278 295L325 230L360 230L390 278L355 300L325 270" fill="none" stroke="#294d5b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M722 295L675 230L640 230L610 278L645 300L675 270" fill="none" stroke="#294d5b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355 300Q500 390 645 300" fill="none" stroke="#5b969b" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M405 175V130H595V175" fill="none" stroke="#5b969b" stroke-width="4"/>
+</g>
+<g fill="none" stroke="#5b8a8c" stroke-width="2"><path d="M278 295L140 190H70M722 295L860 190H930M500 200V105"/></g>
+<g font-family="monospace" font-size="16" fill="#365967"><text x="70" y="172">SERVO A / CLAW</text><text x="790" y="172">SERVO B / CLAW</text><text x="500" y="90" text-anchor="middle">CARRIED X-1 BODY</text></g>
+<g font-family="monospace" font-size="13" fill="#71878a"><text x="500" y="550" text-anchor="middle">CLOSED = RETAIN DURING FLIGHT  /  OPEN = RELEASE ON COMMAND</text></g>
+</svg>
