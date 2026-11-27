@@ -522,3 +522,5 @@ body{background:var(--v5-paper);color:var(--v5-ink)}
  .flightline-copy,.cinematic-copy{opacity:1;transform:none}.split-sequence-copy{position:relative;top:auto}
  .split-sequence-panels{gap:20px}.sequence-panel{opacity:1;transform:none}
 }
+.hero-photo.is-diagram img{object-fit:contain;background:#e8ede6;padding:clamp(12px,2.5vw,30px)}
+.hero-photo.is-diagram:after{background:linear-gradient(180deg,transparent 50%,rgba(14,33,43,.28))}
