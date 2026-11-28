@@ -34,6 +34,21 @@ jobs:
           else
             echo "::warning::Version 07 image archive is not present yet; earlier portfolio versions remain available."
           fi
+      - name: Install Version 08 image updates
+        run: |
+          if [ ! -f preview-v7-asset-updates-final.zip ]; then
+            echo "::error::Upload preview-v7-asset-updates-final.zip to the repository root before deploying Version 08."
+            exit 1
+          fi
+          unzip -oq preview-v7-asset-updates-final.zip -d preview-v7/
+          rm preview-v7-asset-updates-final.zip
+      - name: Publish Version 08 entrypoint
+        run: |
+          cp preview-v7/index.html index.html
+          cp preview-v7/portfolio.css portfolio.css
+          cp preview-v7/portfolio.js portfolio.js
+          mkdir -p assets
+          cp -a preview-v7/assets/. assets/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:

@@ -292,4 +292,46 @@
       });
     });
   }
+
+  // Slideshow logic: timed transitions, manual controls and reduced-motion support.
+  const galleries = $$("[data-carousel]");
+  galleries.forEach(gallery => {
+    const img = $("[data-carousel-image]", gallery);
+    const slideNodes = $$("[data-carousel-slides] [data-src]", gallery);
+    const prev = $("[data-carousel-prev]", gallery);
+    const next = $("[data-carousel-next]", gallery);
+    const counter = $("[data-carousel-count]", gallery);
+    const progress = $("[data-carousel-progress]", gallery);
+    if (!img || slideNodes.length < 2) return;
+    const slides = slideNodes.map(node => ({src:node.dataset.src,alt:node.dataset.alt || ""}));
+    let current = 0, timer = 0, paused = false;
+    const interval = Math.max(2200, Number(gallery.dataset.interval) || 3200);
+    const show = index => {
+      current = (index + slides.length) % slides.length;
+      const slide = slides[current];
+      if (img.getAttribute("src") !== slide.src) {
+        const preload = new Image();
+        preload.onload = () => { img.src = slide.src; img.alt = slide.alt; };
+        preload.onerror = () => { img.alt = slide.alt; };
+        preload.src = slide.src;
+      } else img.alt = slide.alt;
+      if (counter) counter.textContent = String(current+1).padStart(2,"0") + " / " + String(slides.length).padStart(2,"0");
+      if (progress) progress.style.width = ((current+1)/slides.length*100) + "%";
+    };
+    const stop = () => { paused = true; if (timer) clearInterval(timer); timer = 0; };
+    const start = () => {
+      if (reduce || document.hidden || timer) return;
+      paused = false;
+      timer = setInterval(() => { if (!paused) show(current+1); }, interval);
+    };
+    prev?.addEventListener("click", () => { show(current-1); stop(); });
+    next?.addEventListener("click", () => { show(current+1); stop(); });
+    gallery.addEventListener("mouseenter", stop);
+    gallery.addEventListener("mouseleave", start);
+    gallery.addEventListener("focusin", stop);
+    gallery.addEventListener("focusout", start);
+    document.addEventListener("visibilitychange", () => document.hidden ? stop() : start());
+    show(0);
+    start();
+  });
 })();

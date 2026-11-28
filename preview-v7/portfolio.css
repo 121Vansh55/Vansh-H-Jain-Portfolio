@@ -1167,3 +1167,66 @@ body{background:var(--v5-paper);color:var(--v5-ink)}
 @media(prefers-reduced-motion:reduce){
   .aircraft-art img{transition:none!important}
 }
+
+
+/* VERSION 08 — equal-weight subsystem cards and full-frame project galleries. */
+.case-athena{grid-template-columns:1fr!important}
+.subsystem-galleries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-top:10px;padding-bottom:76px}
+.subsystem-gallery{min-width:0;background:#fbfcfa;border:1px solid #d6dfd7;box-shadow:0 16px 38px rgba(24,48,57,.08);padding:10px;overflow:hidden}
+.subsystem-gallery-image{height:clamp(220px,24vw,340px);background:#e8ede6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.subsystem-gallery-image img{width:100%;height:100%;object-fit:contain;padding:10px;mix-blend-mode:multiply;transition:opacity .35s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.subsystem-gallery:hover .subsystem-gallery-image img{transform:scale(1.025)}
+.subsystem-gallery-heading{display:flex;justify-content:space-between;gap:10px;padding:14px 2px 10px;color:#526c72;font:8px "DM Mono",monospace;letter-spacing:.1em}
+.subsystem-gallery-heading span:last-child{color:#1e5e83}
+.gallery-controls,.simple-carousel-controls,.wave-gallery-controls{display:flex;align-items:center;gap:12px}
+.gallery-controls{padding:0 2px 2px}
+.gallery-controls button,.simple-carousel-controls button,.wave-gallery-controls button{border:1px solid #cad7d3;background:#f7f5ee;color:#254c60;width:32px;height:30px;cursor:pointer;font-size:15px;transition:background .2s,color .2s}
+.gallery-controls button:hover,.simple-carousel-controls button:hover,.wave-gallery-controls button:hover{background:#203a49;color:#f5f2ea}
+.gallery-track{height:2px;flex:1;background:#dce4dd;overflow:hidden}
+.gallery-track i{display:block;height:100%;width:33%;background:#285f8b;transition:width .25s}
+.vayu-detail-gallery{margin:18px 0 17px;padding:9px;border:1px solid #d7e0da;background:#fbfcfa}
+.vayu-detail-images{height:clamp(180px,22vw,285px);display:flex;align-items:center;justify-content:center;background:#e9eee8;overflow:hidden}
+.vayu-detail-images img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.simple-carousel-controls{justify-content:center;padding:10px 0 0;color:#62777a;font:8px "DM Mono",monospace;letter-spacing:.1em}
+.athena-field-portrait{position:relative;height:clamp(340px,48vw,620px);overflow:hidden;background:#172f40;margin:0 0 70px}
+.athena-field-portrait>img{width:100%;height:100%;object-fit:cover;object-position:center 47%;opacity:.9}
+.athena-field-portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,29,40,.54),transparent 62%),linear-gradient(0deg,rgba(12,29,40,.4),transparent 55%);pointer-events:none}
+.athena-field-caption{position:absolute;z-index:1;left:clamp(22px,5vw,72px);right:clamp(22px,5vw,72px);bottom:24px;display:flex;justify-content:space-between;color:#f4f2e9;font:8px "DM Mono",monospace;letter-spacing:.16em}
+.activa-parts-showcase{display:block;padding-top:50px;padding-bottom:85px}
+.activa-parts-heading{margin-bottom:22px}
+.activa-components-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.activa-components-grid figure,.alpha-evidence-grid figure{margin:0;background:#f8f8f3;border:1px solid #d9e1dc;box-shadow:0 12px 28px rgba(24,48,57,.06);overflow:hidden}
+.activa-components-grid img{width:100%;height:clamp(180px,19vw,250px);object-fit:contain;padding:16px;background:#eef0e9;mix-blend-mode:multiply}
+.activa-components-grid figcaption,.alpha-evidence-grid figcaption{padding:10px 12px;border-top:1px solid #dbe2dc;color:#5d7476;font:8px "DM Mono",monospace;letter-spacing:.12em}
+.alpha-evidence{padding:20px 0 80px}
+.alpha-evidence-heading{display:flex;justify-content:space-between;padding:0 0 14px;color:#52747c;font:8px "DM Mono",monospace;letter-spacing:.15em}
+.alpha-evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.alpha-evidence-grid img{width:100%;height:clamp(200px,22vw,300px);object-fit:contain;padding:12px;background:#eef0e9;mix-blend-mode:multiply}
+.wave-gallery{position:relative}
+.wave-gallery>img{width:100%;height:100%;min-height:0;object-fit:contain;padding:18px;background:#edf1ee}
+.wave-gallery-controls{position:absolute;left:12px;right:12px;bottom:10px;display:flex;justify-content:center;align-items:center;gap:12px;padding:7px;background:rgba(247,245,238,.9);backdrop-filter:blur(8px);color:#526c72;font:8px "DM Mono",monospace;letter-spacing:.1em}
+.wave-gallery-controls button{width:28px;height:26px}
+.wave-gallery .art-number{z-index:2}
+.art-alpha img{object-fit:contain!important;padding:10px;background:#e8ede6}
+.art-theia img{object-position:50% 50%;object-fit:contain!important}
+.vayu-visual>img{object-fit:contain;background:#e8ede6}
+@media(max-width:900px){
+ .subsystem-galleries{grid-template-columns:1fr 1fr}
+ .subsystem-gallery:last-child{grid-column:1/-1}
+ .subsystem-gallery-image{height:270px}
+ .activa-components-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .alpha-evidence-grid{grid-template-columns:1fr 1fr}
+ .alpha-evidence-grid figure:last-child{grid-column:1/-1}
+}
+@media(max-width:650px){
+ .subsystem-galleries{grid-template-columns:1fr;gap:16px;padding-bottom:48px}
+ .subsystem-gallery:last-child{grid-column:auto}
+ .subsystem-gallery-image{height:260px}
+ .activa-components-grid,.alpha-evidence-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .activa-components-grid img,.alpha-evidence-grid img{height:175px;padding:8px}
+ .alpha-evidence-grid figure:last-child{grid-column:auto}
+ .vayu-detail-images{height:230px}
+ .athena-field-portrait{height:390px;margin-bottom:40px}
+ .athena-field-caption{font-size:7px;flex-direction:column;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.subsystem-gallery-image img,.gallery-track i{transition:none}}

@@ -3,292 +3,395 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#245b85">
-  <meta name="description" content="Vansh H. Jain — engineering portfolio spanning mechanical design, aerospace systems, product development, reverse engineering, research, manufacturing and integration.">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="Vansh H. Jain — mechanical design, aerospace systems and hands-on engineering portfolio.">
   <meta property="og:title" content="Vansh H. Jain | Engineering Portfolio">
-  <meta property="og:description" content="Selected aircraft programmes, mechanisms, CAD projects and hands-on engineering.">
-  <meta property="og:image" content="assets/vayu-hero.jpg">
-  <title>Vansh H. Jain | Engineering Portfolio</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:description" content="An immersive engineering portfolio — aircraft systems, mechanisms, reverse engineering and product development.">
+  <title>Vansh H. Jain — Engineering Portfolio | Version 07</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="brand" href="#top" aria-label="Vansh H. Jain home"><span class="brand-mark">VH<span>.</span></span><span class="brand-name">Vansh H. Jain</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav"><span></span><span></span></button>
-      <nav id="siteNav" class="site-nav" aria-label="Main navigation">
-        <a href="#work">Projects</a>
-        <a href="#programmes">Aircraft</a>
-        <a href="#approach">Research & innovation</a>
-        <a href="#about">About</a>
-        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Vansh H. Jain, home"><span class="monogram">VH<span>.</span></span><span class="wordmark-label">ENGINEERING PORTFOLIO</span></a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+      <a href="#work">Selected work</a>
+      <a href="#aircraft">Aircraft</a>
+      <a href="#approach">Approach</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
+    </nav>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Mechanical engineering undergraduate · Bengaluru, India</p>
-          <h1>VANSH H. JAIN</h1>
-          <p class="hero-specialism">Mechanical Design <span>/</span> Aerospace Systems</p>
-          <p class="hero-lede">Designing, building and integrating real-world engineering systems across mechanical design, aerospace programmes and product development. My work moves between research, CAD, material selection, fabrication, assembly and testing.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="mailto:vanshjaincoc@gmail.com">Contact me <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-skills"><span>Aircraft development</span><i></i><span>CAD / CAE</span><i></i><span>Manufacturing & prototyping</span><i></i><span>Systems integration</span></div>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span>Mechanical engineering · Bengaluru, India</p>
+        <h1>Vansh<br><span>H. Jain.</span></h1>
+        <p class="hero-role">Mechanical Design <i>/</i> Aerospace Systems <i>/</i> Product Development</p>
+        <p class="hero-intro">I work across the full engineering loop — understanding a problem, developing the design, making the hardware, and seeing how it performs outside the CAD environment.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#flightline">Explore selected work <span>↓</span></a>
+          <a class="btn-text" href="mailto:vanshjaincoc@gmail.com">Start a conversation <span>↗</span></a>
         </div>
-        <div class="hero-visual">
-          <div class="hero-image-frame">
-            <img src="assets/vayu-hero.jpg" alt="VAYU aircraft at SAE Aero Design East 2026 in Lakeland, Florida">
-            <div class="image-index"><span>TEAM ARCIS / VAYU</span><span>SAE AERO DESIGN EAST · 2026</span></div>
-          </div>
-          <div class="hero-stamp"><span class="stamp-top">TEAM ARCIS</span><strong>VAYU</strong><span class="stamp-bottom">VICE-CAPTAIN · 2026</span></div>
-          <div class="hero-note"><span class="note-line"></span><span>From CAD model<br>to competition field.</span></div>
+        <div class="hero-capabilities" aria-label="Areas of work">
+          <span>Aircraft development</span><b></b><span>CAD / CAE</span><b></b><span>Mechanism design</span><b></b><span>Build & integration</span>
         </div>
       </div>
-      <div class="hero-bottom"><span>ENGINEERING PORTFOLIO / 2026</span><span>MECHANICAL DESIGN · AEROTECH · RESEARCH · PRODUCT DEVELOPMENT</span><a href="#work">SCROLL TO EXPLORE ↓</a></div>
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <img data-hero-image src="assets/vayu-hero.webp" alt="VAYU aircraft at SAE Aero Design East 2026" data-parallax="0.12">
+          <div class="photo-topline"><span data-hero-kicker>TEAM ARCIS / VAYU</span><span>AIRCRAFT DEVELOPMENT · 2026</span></div>
+          <div class="photo-caption"><span class="caption-index">01</span><span data-hero-caption>From design reviews to the competition flightline.</span></div>
+        </div>
+        <div class="hero-drawing-note"><span class="note-cross">＋</span><span>DESIGN<br>TO FIELD</span></div>
+        <div class="hero-coord">SAE AERO DESIGN EAST<br>LAKELAND, FLORIDA</div>
+        <div class="hero-slide-controls" role="group" aria-label="Hero image selection">
+          <button class="is-active" type="button" data-hero-slide data-src="assets/vayu-hero.webp" data-alt="VAYU aircraft at SAE Aero Design East 2026" data-kicker="TEAM ARCIS / VAYU" data-caption="VAYU on the SAE Aero Design East flightline." aria-pressed="true"><span>01</span> VAYU</button>
+          <button type="button" data-hero-slide data-src="assets/athena-hero.webp" data-alt="Vansh with the ATHENA aircraft during field testing" data-kicker="TEAM ARCIS / ATHENA" data-caption="ATHENA — from subsystem design to field integration." aria-pressed="false"><span>02</span> ATHENA</button>
+          
+        </div>
+      </div>
+      <div class="hero-footer"><span>DESIGN · FABRICATION · INTEGRATION · TEST</span><a href="#snapshot">SCROLL TO EXPLORE <span>↓</span></a></div>
     </section>
 
-    <section class="proof-strip" aria-label="Engineering at a glance">
-      <div class="proof-intro">Engineering at a glance<br><span>Selected platforms, competitions and team outcomes</span></div>
-      <div class="proof-item"><strong>06</strong><span>Team ARCIS aircraft platforms<br>AVALON to THEIA</span></div>
-      <div class="proof-item"><strong>04</strong><span>International competition entries<br>AIAA DBF & SAE Aero Design</span></div>
-      <div class="proof-item"><strong>12<span>th</span></strong><span>SAE Aero Design East 2026<br>VAYU · Overall team result</span></div>
-      <div class="proof-item"><strong>3<span>rd</span></strong><span>SAE Aero Design West 2024<br>MARUT · Regular Class report</span></div>
+    <section class="snapshot" id="snapshot" aria-label="Portfolio highlights">
+      <div class="snapshot-label">A few reference points <span>— work with Team ARCIS</span></div>
+      <div class="metric"><strong>06</strong><span>Aircraft platforms<br>AVALON → THEIA</span></div>
+      <div class="metric"><strong>04</strong><span>International competition<br>entries</span></div>
+      <div class="metric"><strong>12<span class="ordinal">th</span></strong><span>SAE Aero Design East 2026<br>overall team result</span></div>
+      <div class="metric"><strong>03<span class="ordinal">rd</span></strong><span>SAE Aero Design West 2024<br>Regular Class report</span></div>
     </section>
 
-    <section class="section work-section" id="work">
-      <div class="section-heading">
-        <div><p class="eyebrow dark-eyebrow">01 / Selected engineering work</p><h2>Designed to work in the real world.</h2></div>
-        <p class="section-intro">A mix of aerospace hardware, mechanical systems and reverse-engineering projects. Each case study distinguishes my own contribution from the wider team effort.</p>
+
+    <section class="cinematic-journey" id="flightline" aria-label="Connected VAYU and ATHENA engineering story">
+      <div class="cinematic-journey-stage">
+        <article class="journey-scene journey-scene-vayu" data-journey-scene="vayu">
+          <img class="journey-scene-image" src="assets/vayu-field.webp" alt="Vansh seated beside the VAYU aircraft with the transmitter at the field">
+          <div class="journey-scene-shade"></div>
+          <div class="journey-scene-meta"><span>FIELD STUDY / 01</span><span>TEAM ARCIS — VAYU — 2026</span></div>
+          <div class="journey-scene-copy">
+            <p class="journey-kicker"><span></span> AIRCRAFT DEVELOPMENT / TEAM LEADERSHIP</p>
+            <h2>Designed in the workshop.<br><em>Experienced on the field.</em></h2>
+            <p>VAYU brought together aircraft development, subsystem integration and a year of team operations. My role combined landing-gear work with the responsibility of leading the team through the competition.</p>
+            <div class="journey-scene-stat"><strong>12<sup>th</sup></strong><span>OVERALL TEAM RESULT<br>SAE AERO DESIGN EAST · LAKELAND, FLORIDA</span></div>
+          </div>
+        </article>
+        <article class="journey-scene journey-scene-athena" data-journey-scene="athena">
+          <img class="journey-scene-image" src="assets/athena-hero.webp" alt="Vansh with the ATHENA aircraft during field testing">
+          <div class="journey-scene-shade"></div>
+          <div class="journey-scene-meta"><span>FIELD STUDY / 02</span><span>AIAA DBF — ATHENA — 2025</span></div>
+          <div class="journey-scene-copy">
+            <p class="journey-kicker"><span></span> AIRCRAFT DEVELOPMENT / MECHANICAL SYSTEMS</p>
+            <h2>ATHENA.<br><em>Designed around the mission.</em></h2>
+            <p>For AIAA Design/Build/Fly 2025, my primary mechanical contributions covered the landing gear, wingtip bottle pylons and the X-1 retention and release mechanism. The subsystem work is explored in the technical study below.</p>
+            <a href="#case-athena">Continue into the ATHENA subsystem study <span>↘</span></a>
+          </div>
+          <div class="journey-art-note">ATHENA / AIAA DESIGN·BUILD·FLY — 2025</div>
+        </article>
+        <div class="journey-progress" aria-hidden="true"><span class="journey-progress-vayu"></span><span class="journey-progress-athena"></span><i></i></div>
+        <div class="journey-scroll-note">ONE CONTINUOUS STORY <span>↓</span></div>
+      </div>
+    </section>
+
+    <section class="work-section section-wrap" id="work">
+      <div class="section-intro-row">
+        <div><p class="eyebrow"><span class="section-num">01</span> Selected engineering work</p><h2>From concept<br><em>to working hardware.</em></h2></div>
+        <p class="section-deck">A considered selection of aircraft subsystems, mechanisms and reverse-engineering work. The visual rhythm shifts with each project, while every case study stays clear about individual and team contributions.</p>
       </div>
 
-      <article class="project-feature project-vayu">
-        <div class="project-copy">
-          <div class="project-meta"><span class="project-number">01</span><span class="status-pill live">Competition aircraft</span><span class="meta-year">2026</span></div>
-          <h3>VAYU <span>—</span> landing gear & aircraft integration</h3>
-          <p class="project-summary">The latest Team ARCIS aircraft programme, developed for SAE Aero Design East 2026. I served as Vice-Captain and contributed to landing-gear development, aircraft integration, technical review and the operational work needed to take the aircraft to competition.</p>
-          <div class="contribution-box">
-            <p class="micro-label">MY CONTRIBUTION</p>
+      <article class="case case-vayu" id="case-vayu">
+        <div class="case-visual vayu-visual">
+          <img src="assets/vayu-case.webp" alt="Vansh with the VAYU aircraft at SAE Aero Design East 2026" data-parallax="0.08">
+          <div class="visual-foot"><span>01 / VAYU</span><span>SAE AERO DESIGN EAST · 2026</span></div>
+        </div>
+        <div class="case-content">
+          <div class="case-kicker"><span>01</span><i></i><span>Aircraft development / integration</span><time>2026</time></div>
+          <h3>VAYU <small>Landing gear & aircraft integration</small></h3>
+          <p class="case-lede">The latest Team ARCIS aircraft programme, developed for SAE Aero Design East 2026. I served as Vice-Captain, with hands-on responsibility for landing-gear development and integration alongside wider technical and operational leadership.</p>
+          <div class="contribution">
+            <p class="micro">MY CONTRIBUTION</p>
             <ul>
-              <li>Designed an interim aluminium landing-gear assembly to keep the build and testing schedule moving while the external carbon-fibre component was in transit.</li>
-              <li>Handled gear sizing and height calculations, then coordinated laser cutting, bending, assembly and installation on the fuselage.</li>
-              <li>Once the commercially supplied carbon-fibre gear arrived, supported its integration. The final component used a compact layered-strip construction and differed only slightly from the original design concept.</li>
-              <li>As Vice-Captain, coordinated department supervisors, technical reviews, inspections, logistics, procurement, finance and external engagements.</li>
+              <li>Designed an interim aluminium landing-gear assembly to keep the build and test schedule moving while the external carbon-fibre component was in transit.</li>
+              <li>Worked through gear height and installation requirements, then coordinated laser cutting, bending, assembly and fuselage fitment.</li>
+              <li>Supported integration of the commercially supplied carbon-fibre landing gear when it arrived. Its layered-strip construction was close to the original design intent, with minor geometry differences.</li>
+              <li>As Vice-Captain, handled team-wide manufacturing responsibilities and coordination, aligning department supervisors across fabrication, procurement, assembly and build execution, alongside technical reviews, inspections, logistics, finance and external engagements.</li>
             </ul>
           </div>
-          <div class="tag-row"><span>Landing gear</span><span>Sheet-metal fabrication</span><span>Composite integration</span><span>Team leadership</span></div>
-          <div class="result-line"><strong>12th overall</strong><span>Team result · also 8th in Technical Design Report, 10th in Mission Performance and 2nd in the MathWorks Simulation Award · Lakeland, Florida.</span></div>
-        </div>
-        <div class="project-media">
-          <img src="assets/project-montage.svg" class="sprite-vayu" alt="VAYU aircraft field photographs, aircraft handling and layered carbon-fibre landing-gear material" loading="lazy">
-          <p class="media-caption">Aircraft handling, competition operations and landing-gear material references</p>
+          <div class="vayu-detail-gallery" data-carousel data-interval="3200" aria-label="Additional VAYU contribution photographs">
+            <div class="vayu-detail-images"><img data-carousel-image src="assets/vayu-green.webp" alt="Vansh in a green T-shirt working beside the VAYU aircraft"></div>
+            <div class="simple-carousel-controls"><button type="button" data-carousel-prev aria-label="Previous VAYU image">←</button><span data-carousel-count>01 / 02</span><button type="button" data-carousel-next aria-label="Next VAYU image">→</button></div>
+            <div hidden data-carousel-slides>
+              <span data-src="assets/vayu-green.webp" data-alt="Vansh in a green T-shirt working beside the VAYU aircraft"></span>
+              <span data-src="assets/vayu-strips.webp" data-alt="Four aluminium landing-gear strips laid over the profile drawing"></span>
+            </div>
+          </div>
+          <div class="tags"><span>Landing gear</span><span>Sheet-metal fabrication</span><span>Composite integration</span><span>Team leadership</span></div>
+          <div class="result"><strong>12th overall</strong><span>Team result at SAE Aero Design East 2026, Lakeland, Florida.</span></div>
         </div>
       </article>
 
-      <div class="section-divider"><span>02</span><span>Aircraft subsystems / ATHENA</span><span class="divider-line"></span></div>
-      <article class="project-feature project-athena reverse">
-        <div class="project-copy">
-          <div class="project-meta"><span class="project-number">02</span><span class="status-pill">Aircraft subsystems</span><span class="meta-year">2025</span></div>
-          <h3>ATHENA <span>—</span> designing for repeatability</h3>
-          <p class="project-summary">ATHENA was developed for the AIAA Design/Build/Fly 2025 mission. My main work covered landing gear, wingtip-mounted bottle pylons and a separate servo-operated retention mechanism for the X-1 carried aircraft. I also provided limited CAD support for the horizontal stabiliser.</p>
-          <div class="contribution-box">
-            <p class="micro-label">MY CONTRIBUTION</p>
+      <div class="case-divider"><span>Subsystem design</span><span class="line"></span><span>02 — ATHENA</span></div>
+      <article class="case case-athena" id="case-athena">
+        <div class="case-content">
+          <div class="case-kicker"><span>02</span><i></i><span>Aircraft mechanisms / design iteration</span><time>2025</time></div>
+          <h3>ATHENA <small>Landing gear, pylons & X-1 release</small></h3>
+          <p class="case-lede">ATHENA was developed for AIAA Design/Build/Fly 2025. My primary design work covered the landing gear, wingtip bottle pylons and a servo-operated retention mechanism for the X-1 carried aircraft.</p>
+          <div class="contribution">
+            <p class="micro">THREE SUBSYSTEMS I WORKED ON</p>
+            <div class="subsystem-list">
+              <div><b>01 / LANDING GEAR</b><p>After the first aluminium 5052/6061 gear took a permanent bend during a test landing, I redesigned the assembly around a 200 GSM multidirectional carbon-fibre construction and coordinated external manufacture. The resulting gear was reusable for subsequent builds. The nose-gear steering arrangement was also simplified for reliability.</p></div>
+              <div><b>02 / WINGTIP PYLONS</b><p>Developed the final 3D-printed adapter with a sliding T-groove interface and Velcro bottle restraints. Relocating the stores from below the wing to the tips made ground loading and unloading simpler.</p></div>
+              <div><b>03 / X-1 DROPPING MECHANISM</b><p>Designed a two-servo, two-claw locking assembly. Each servo operated one claw to retain the carried vehicle during flight; both opened on command for release. The first working iteration performed as intended.</p></div>
+            </div>
+          </div>
+          <p class="support-note">I also supported CATIA modelling and dimensional work on the horizontal stabiliser; this was a supporting contribution rather than sole ownership of the empennage. During the same programme, I developed an alternative tail-dragger landing-gear layout as an unbuilt design option; the team proceeded with the nose-gear configuration.</p>
+          <div class="tags"><span>Carbon-fibre gear</span><span>3D printing</span><span>Servo actuation</span><span>CATIA V5</span></div>
+          <div class="result"><strong>21st</strong><span>Team Technical Design Report result at AIAA DBF 2025, Tucson, Arizona.</span></div>
+        </div>
+      </article>
+      <section class="subsystem-galleries section-wrap" aria-label="ATHENA subsystem image galleries">
+        <article class="subsystem-gallery" data-carousel data-interval="3100">
+          <div class="subsystem-gallery-image"><img data-carousel-image src="assets/athena-gear-main.webp" alt="ATHENA composite main landing gear"></div>
+          <div class="subsystem-gallery-heading"><span>01 / LANDING GEAR</span><span data-carousel-count>01 / 03</span></div>
+          <div class="gallery-controls"><button type="button" data-carousel-prev aria-label="Previous landing gear image">←</button><div class="gallery-track"><i data-carousel-progress></i></div><button type="button" data-carousel-next aria-label="Next landing gear image">→</button></div>
+          <div hidden data-carousel-slides>
+            <span data-src="assets/athena-gear-main.webp" data-alt="ATHENA composite main landing gear"></span>
+            <span data-src="assets/athena-gear-nose.webp" data-alt="ATHENA black inverted-U nose landing gear"></span>
+            <span data-src="assets/athena-gear-aluminium.webp" data-alt="ATHENA aluminium landing gear iterations on a weighing scale"></span>
+          </div>
+        </article>
+        <article class="subsystem-gallery" data-carousel data-interval="3100">
+          <div class="subsystem-gallery-image"><img data-carousel-image src="assets/athena-pylon-aircraft.webp" alt="ATHENA wingtip pylon installed on the aircraft"></div>
+          <div class="subsystem-gallery-heading"><span>02 / WINGTIP PYLONS</span><span data-carousel-count>01 / 04</span></div>
+          <div class="gallery-controls"><button type="button" data-carousel-prev aria-label="Previous wingtip pylon image">←</button><div class="gallery-track"><i data-carousel-progress></i></div><button type="button" data-carousel-next aria-label="Next wingtip pylon image">→</button></div>
+          <div hidden data-carousel-slides>
+            <span data-src="assets/athena-pylon-aircraft.webp" data-alt="ATHENA wingtip pylon installed on the aircraft"></span>
+            <span data-src="assets/athena-pylon-final-cad.webp" data-alt="CATIA view of the final ATHENA wingtip pylon"></span>
+            <span data-src="assets/athena-pylon-revised-cad.webp" data-alt="Revised CAD iteration of the ATHENA wingtip pylon"></span>
+            <span data-src="assets/athena-pylon-printed-parts.webp" data-alt="Printed ATHENA wingtip pylon parts on a work surface"></span>
+          </div>
+        </article>
+        <article class="subsystem-gallery" data-carousel data-interval="3100">
+          <div class="subsystem-gallery-image"><img data-carousel-image src="assets/athena-x1-prototype.webp" alt="ATHENA X-1 dropping mechanism prototype"></div>
+          <div class="subsystem-gallery-heading"><span>03 / X-1 DROPPING MECHANISM</span><span data-carousel-count>01 / 04</span></div>
+          <div class="gallery-controls"><button type="button" data-carousel-prev aria-label="Previous X-1 mechanism image">←</button><div class="gallery-track"><i data-carousel-progress></i></div><button type="button" data-carousel-next aria-label="Next X-1 mechanism image">→</button></div>
+          <div hidden data-carousel-slides>
+            <span data-src="assets/athena-x1-prototype.webp" data-alt="ATHENA X-1 dropping mechanism prototype"></span>
+            <span data-src="assets/athena-x1-closeup.webp" data-alt="Close-up of the ATHENA X-1 servo claw mechanism"></span>
+            <span data-src="assets/athena-x1-blue-wing-adapter.webp" data-alt="Blue X-1 aircraft attachment component"></span>
+            <span data-src="assets/athena-x1-retainer-hardware.webp" data-alt="ATHENA X-1 retention hardware detail"></span>
+          </div>
+        </article>
+      </section>
+      <section class="athena-field-portrait" aria-label="ATHENA aircraft field photograph">
+        <img src="assets/athena-ambient.webp" alt="Vansh standing beside the ATHENA aircraft on the runway in the evening light">
+        <div class="athena-field-caption"><span>ATHENA / FIELD STUDY</span><span>AIAA DESIGN / BUILD / FLY · 2025</span></div>
+      </section>
+      <section class="chapter-bridge chapter-bridge-activa" data-chapter="activa" aria-label="Honda Activa reverse engineering chapter">
+        <div class="chapter-bridge-stage">
+          <div class="chapter-bridge-art"><img src="assets/activa-assembly.webp" alt="CATIA V5 assembly model of the replicated Honda Activa front suspension"></div>
+          <div class="chapter-bridge-grid" aria-hidden="true"></div>
+          <div class="chapter-bridge-meta"><span>CHAPTER 03 / REVERSE ENGINEERING</span><span>PHYSICAL VEHICLE → CATIA V5</span></div>
+          <div class="chapter-bridge-copy">
+            <p class="chapter-bridge-kicker">MEASURE FIRST. MODEL SECOND.</p>
+            <h2>From the actual assembly<br><em>to a point-to-point model.</em></h2>
+            <p>I opened the front section of the vehicle, measured the accessible geometry, returned to the hardware to verify uncertain details, and cross-checked technical references before building the components and assembly in CATIA V5.</p>
+          </div>
+          <div class="chapter-bridge-steps"><span>01 / PHYSICAL INSPECTION</span><span>02 / MANUAL MEASUREMENT</span><span>03 / CAD RECONSTRUCTION</span></div>
+          <div class="chapter-bridge-index">INDIVIDUAL PROJECT <b>03</b></div>
+        </div>
+      </section>
+
+      <div class="case-divider"><span>Reverse engineering</span><span class="line"></span><span>03 — HONDA ACTIVA</span></div>
+      <article class="case case-activa">
+        <div class="case-visual diagram-feature">
+          <img src="assets/activa-assembly-side.webp" alt="Alternate CATIA V5 assembly view of the replicated Honda Activa front suspension" data-parallax="0.05">
+          <div class="visual-foot"><span>03 / SUSPENSION REPLICATION</span><span>CATIA V5 · PARTS + ASSEMBLY</span></div>
+        </div>
+        <div class="case-content">
+          <div class="case-kicker"><span>03</span><i></i><span>Individual reverse-engineering project</span><time>Individual project</time></div>
+          <h3>Honda Activa <small>Front suspension replication</small></h3>
+          <p class="case-lede">A point-to-point replication of the front suspension, developed from a physical vehicle rather than a ready-made CAD reference.</p>
+          <div class="contribution">
+            <p class="micro">MY PROCESS</p>
             <ul>
-              <li><b>Landing gear:</b> the first aluminium 5052/6061 design could take a permanent bend on landing impact and was not reliably reusable. I redesigned the gear around a 200 GSM multidirectional carbon-fibre construction and coordinated external manufacture. The resulting gear was reusable for later aircraft builds.</li>
-              <li><b>Nose gear:</b> moved away from an overly complicated steering arrangement towards a simpler, more reliable configuration.</li>
-              <li><b>Pylons:</b> developed the final 3D-printed wingtip adapter with a sliding T-groove interface and Velcro bottle restraints. Moving the stores from beneath the wing to the tips made ground loading and unloading simpler.</li>
-              <li><b>X-1 retention:</b> independently developed a two-servo, two-claw locking assembly. Each servo operated one claw; the claws retained the carried vehicle during flight and opened on command for release. The first working iteration performed as intended.</li>
-              <li><b>Horizontal stabiliser:</b> supported CATIA modelling and dimensional work. This was a supporting contribution, not sole ownership of the empennage design.</li>
+              <li>Opened the front section of the scooter and measured accessible geometry using the tools available.</li>
+              <li>Returned to the physical assembly wherever a dimension or interface needed another check.</li>
+              <li>Cross-referenced published technical specifications and dimensional references to fill gaps in the measurement set.</li>
+              <li>Modelled the components individually in CATIA V5, then built the assembly and prepared drawing views.</li>
             </ul>
           </div>
-          <div class="tag-row"><span>Carbon-fibre landing gear</span><span>3D printing</span><span>Sliding T-groove</span><span>Servo mechanism</span><span>CATIA V5</span></div>
-          <div class="result-line"><strong>21st in Technical Design Report</strong><span>Team result · AIAA Design/Build/Fly 2025 · Tucson, Arizona.</span></div>
-        </div>
-        <div class="project-media">
-          <img src="assets/project-montage.svg" class="sprite-athena" alt="ATHENA aircraft, CAD pylon development and the black 3D-printed X-1 release mechanism" loading="lazy">
-          <p class="media-caption">Aircraft photographs, pylon development and X-1 release mechanism</p>
+          <div class="tags"><span>Physical measurement</span><span>Reverse engineering</span><span>Part design</span><span>Assembly</span><span>Drafting</span></div>
         </div>
       </article>
 
-      <div class="section-divider"><span>03</span><span>Reverse engineering / two-wheeler systems</span><span class="divider-line"></span></div>
-      <article class="project-feature project-activa">
-        <div class="project-copy">
-          <div class="project-meta"><span class="project-number">03</span><span class="status-pill">Individual project</span><span class="meta-year">2025</span></div>
-          <h3>Honda Activa <span>—</span> front suspension replication</h3>
-          <p class="project-summary">A dimension-driven reverse-engineering exercise carried out on a physical scooter. I opened the front section, measured the available geometry, researched technical references and reconstructed the suspension assembly component by component in CATIA V5.</p>
-          <div class="contribution-box">
-            <p class="micro-label">MY CONTRIBUTION</p>
-            <ul>
-              <li>Disassembled the front section and recorded dimensions using the measuring tools available to me.</li>
-              <li>Repeated physical checks wherever dimensions were difficult to capture, and cross-referenced technical specifications published online.</li>
-              <li>Modelled the individual parts — including fork members, spring, tubes and threaded components — and recreated the assembly.</li>
-              <li>Prepared component views and assembly-level CAD documentation.</li>
-            </ul>
-          </div>
-          <div class="tag-row"><span>Reverse engineering</span><span>CATIA V5</span><span>Part design</span><span>Assembly</span><span>Drafting</span></div>
+      <section class="activa-parts-showcase" aria-label="Honda Activa suspension individual component models">
+        <div class="activa-parts-heading"><span>03A / COMPONENT BREAKDOWN</span><h3>Individual parts.<br><em>One reconstructed assembly.</em></h3><p>Six distinct CATIA V5 component views from the reverse-engineering exercise.</p></div>
+        <div class="activa-components-grid">
+          <figure><img src="assets/activa-component-01.webp" alt="Honda Activa suspension component one"><figcaption>PART 01</figcaption></figure>
+          <figure><img src="assets/activa-component-02.webp" alt="Honda Activa suspension component two"><figcaption>PART 02</figcaption></figure>
+          <figure><img src="assets/activa-component-03.webp" alt="Honda Activa suspension component three"><figcaption>PART 03</figcaption></figure>
+          <figure><img src="assets/activa-component-04.webp" alt="Honda Activa suspension component four"><figcaption>PART 04</figcaption></figure>
+          <figure><img src="assets/activa-component-05.webp" alt="Honda Activa suspension component five"><figcaption>PART 05</figcaption></figure>
+          <figure><img src="assets/activa-component-06.webp" alt="Honda Activa suspension component six"><figcaption>PART 06</figcaption></figure>
         </div>
-        <div class="project-media">
-          <img src="assets/project-montage.svg" class="sprite-activa" alt="CATIA views of the replicated Honda Activa suspension assembly and its individual components" loading="lazy">
-          <p class="media-caption">Component modelling, fork geometry, spring and assembly views</p>
-        </div>
-      </article>
+      </section>
 
-      <div class="section-divider"><span>04</span><span>Rotorcraft / ALPHA</span><span class="divider-line"></span></div>
-      <article class="project-feature project-alpha reverse">
-        <div class="project-copy">
-          <div class="project-meta"><span class="project-number">04</span><span class="status-pill">Team design programme</span><span class="meta-year">2024</span></div>
-          <h3>ALPHA <span>—</span> landing gear & payload-drop mechanism</h3>
-          <p class="project-summary">A multirotor UAS developed by Team ARCIS Rotor Division for Aerothon 2024. My direct design contribution focused on the fixed landing gear and the payload-dropping mechanism, supported by CAD modelling, drawing preparation and build fit-checks.</p>
-          <div class="contribution-box">
-            <p class="micro-label">MY CONTRIBUTION</p>
+      <div class="case-divider"><span>Rotorcraft systems</span><span class="line"></span><span>04 — ALPHA</span></div>
+      <section class="chapter-bridge chapter-bridge-alpha" data-chapter="alpha" aria-label="ALPHA multirotor mechanical systems chapter">
+        <div class="chapter-bridge-stage">
+          <div class="chapter-bridge-art"><img src="assets/alpha-rotor-cover.webp" alt="ALPHA multirotor rotor-division design presentation cover"></div>
+          <div class="chapter-bridge-grid" aria-hidden="true"></div>
+          <div class="chapter-bridge-meta"><span>CHAPTER 04 / ROTOR DIVISION</span><span>TEAM ARCIS — ALPHA</span></div>
+          <div class="chapter-bridge-copy">
+            <p class="chapter-bridge-kicker">MECHANICAL SUBSYSTEMS / UAV</p>
+            <h2>Structure to support.<br><em>Mechanism to deliver.</em></h2>
+            <p>My direct design work for ALPHA focused on the fixed landing gear and payload-dropping mechanism, including component detailing, CATIA drawings and build fit-check support with the wider Rotor Division.</p>
+          </div>
+          <div class="chapter-bridge-steps"><span>01 / FIXED LANDING GEAR</span><span>02 / PAYLOAD DROP</span><span>03 / DRAWING & FIT-CHECK</span></div>
+          <div class="chapter-bridge-index">MECHANICAL DESIGN <b>04</b></div>
+        </div>
+      </section>
+
+      <article class="case case-alpha">
+        <div class="case-content">
+          <div class="case-kicker"><span>04</span><i></i><span>Rotor Division / mechanical subsystems</span><time>2024</time></div>
+          <h3>ALPHA <small>Landing gear & payload-drop mechanism</small></h3>
+          <p class="case-lede">A multirotor platform developed by Team ARCIS Rotor Division. My direct design contribution focused on the fixed landing gear and payload-dropping mechanism.</p>
+          <div class="contribution">
+            <p class="micro">MY CONTRIBUTION</p>
             <ul>
-              <li>Worked on the fixed landing-gear concept and its integration with the central structure.</li>
+              <li>Worked on the fixed landing-gear concept and the way it integrated with the central structure.</li>
               <li>Designed the payload-dropping mechanism and detailed its separate components for assembly.</li>
-              <li>Prepared mechanical CAD and drawing views, then supported build and fit-check activities with the wider team.</li>
+              <li>Prepared CATIA mechanical drawings and supported build fit-checks with the wider team.</li>
             </ul>
           </div>
-          <div class="tag-row"><span>UAV mechanisms</span><span>Landing gear</span><span>CAD detailing</span><span>Assembly</span></div>
-          <p class="small-note">The project was a team effort; the subsystem descriptions above refer to my own work.</p>
+          <div class="tags"><span>UAV mechanisms</span><span>Landing gear</span><span>CAD detailing</span><span>Assembly</span></div>
+          <p class="support-note">The aircraft and competition effort were team-led; the subsystem descriptions above refer to my own work.</p>
         </div>
-        <div class="project-media">
-          <img src="assets/project-montage.svg" class="sprite-alpha" alt="ALPHA rotorcraft drawing, landing gear and payload mechanism design/build photographs" loading="lazy">
-          <p class="media-caption">Rotor Division drawing set, dropping mechanism and assembly work</p>
-        </div>
-      </article>
-
-      <div class="section-divider"><span>05</span><span>Earlier aircraft programmes / AVALON & MARUT</span><span class="divider-line"></span></div>
-      <article class="project-feature project-early">
-        <div class="project-copy">
-          <div class="project-meta"><span class="project-number">05</span><span class="status-pill">Build & team contribution</span><span class="meta-year">2024</span></div>
-          <h3>AVALON & MARUT <span>—</span> learning through successive builds</h3>
-          <p class="project-summary">I joined Team ARCIS after AVALON Mark I had already been built. My involvement began with Mark II and continued through Mark III, followed by MARUT. Across these builds, my contribution was hands-on support rather than primary aircraft design ownership.</p>
-          <div class="contribution-box">
-            <p class="micro-label">MY CONTRIBUTION</p>
-            <ul>
-              <li>AVALON Mark II and Mark III: supported assembly, fabrication activities, material procurement and logistics. I was not involved in the original Mark I build.</li>
-              <li>MARUT: contributed to assembly, fabrication support, material procurement and logistics alongside the wider team.</li>
-            </ul>
-          </div>
-          <div class="timeline-results">
-            <div><span>AVALON / AIAA DBF 2024</span><strong>14th</strong><small>Technical Design Report · team result</small></div>
-            <div><span>MARUT / SAE Aero Design West 2024</span><strong>3rd</strong><small>Written Design Report, Regular Class · team result</small></div>
-          </div>
-        </div>
-        <div class="project-media">
-          <img src="assets/project-montage.svg" class="sprite-early" alt="AVALON and MARUT aircraft photographs and the SAE Aero Design West 2024 third-place team award" loading="lazy">
-          <p class="media-caption">AVALON later iterations, MARUT and the Regular Class Written Design Report award</p>
+        <div class="case-visual diagram-feature">
+          <img src="assets/alpha-mechanisms-collage.webp" alt="ALPHA landing gear assembly drawing and payload-dropping mechanism component drawing sheet" data-parallax="0.05">
+          <div class="visual-foot"><span>04 / ALPHA MECHANICAL SYSTEMS</span><span>LANDING GEAR + PAYLOAD DROP</span></div>
         </div>
       </article>
+      <section class="alpha-evidence" aria-label="ALPHA landing gear and payload-drop evidence">
+        <div class="alpha-evidence-heading"><span>04A / DESIGN EVIDENCE</span><span>ROTOR DIVISION</span></div>
+        <div class="alpha-evidence-grid">
+          <figure><img src="assets/alpha-gear-prototype.webp" alt="Physical ALPHA landing gear prototype"><figcaption>LANDING GEAR / PROTOTYPE</figcaption></figure>
+          <figure><img src="assets/alpha-drop-configuration-a.webp" alt="ALPHA payload-dropping mechanism in closed configuration"><figcaption>MECHANISM / CLOSED</figcaption></figure>
+          <figure><img src="assets/alpha-drop-configuration-b.webp" alt="ALPHA payload-dropping mechanism in open configuration"><figcaption>MECHANISM / OPEN</figcaption></figure>
+        </div>
+      </section>
     </section>
 
-
-    <section class="programme-section" id="programmes" aria-labelledby="programmes-title">
-      <div class="programme-heading">
-        <div><p class="eyebrow dark-eyebrow">06 / Aircraft programmes</p><h2 id="programmes-title">Six aircraft. One evolving build experience.</h2></div>
-        <p>My Team ARCIS experience spans early build support, subsystem design, aircraft integration and team leadership. Contribution labels below describe my involvement, not sole ownership of each aircraft.</p>
-      </div>
-      <div class="programme-grid">
-        <article class="programme-card"><span class="programme-code">01 / 2024</span><h3>AVALON</h3><p>AIAA Design/Build/Fly</p><strong>Mark II & III · build support</strong><small>Assembly, fabrication support, material procurement and logistics. Not involved in Mark I.</small><b>14th · Technical Design Report</b></article>
-        <article class="programme-card"><span class="programme-code">02 / 2024</span><h3>MARUT</h3><p>SAE Aero Design West</p><strong>Build & team contribution</strong><small>Assembly, fabrication support, material procurement and logistics.</small><b>3rd · Regular Class Design Report</b></article>
-        <article class="programme-card"><span class="programme-code">03 / 2025</span><h3>ATHENA</h3><p>AIAA Design/Build/Fly</p><strong>Aircraft subsystems</strong><small>Landing gear, wingtip pylons, X-1 release mechanism and supporting stabiliser CAD.</small><b>21st · Technical Design Report</b></article>
-        <article class="programme-card featured"><span class="programme-code">04 / 2026</span><h3>VAYU</h3><p>SAE Aero Design East</p><strong>Vice-Captain · integration</strong><small>Landing-gear development and integration, technical review and competition operations.</small><b>12th · Overall team result</b></article>
-        <article class="programme-card"><span class="programme-code">05 / 2024</span><h3>ALPHA</h3><p>SAEINDIA Aerothon</p><strong>Rotor Division · mechanisms</strong><small>Landing gear and payload-dropping mechanism design, drawings and build support.</small><b>Top 20 · Final-round qualification</b></article>
-        <article class="programme-card"><span class="programme-code">06 / 2026</span><h3>THEIA</h3><p>Team ARCIS research aircraft</p><strong>Research programme</strong><small>Developed by the team ahead of SAE Aero Design East 2026; part of the wider aircraft programme.</small><b>Research aircraft</b></article>
-      </div>
-    </section>
-    <section class="engineering-section" id="approach">
-      <div class="engineering-head">
-        <div><p class="eyebrow">07 / Research & innovation</p><h2>Explore the problem.<br><em>Build the answer.</em></h2></div>
-        <p>Alongside aircraft development, I have worked on academic prototypes, a solid-model rocket design study and an ongoing eVTOL project. This section captures experimentation, research and work that is still developing.</p>
-      </div>
-      <div class="process-ribbon" aria-label="Engineering development process">
-        <div class="process-step"><span>01</span><strong>Research</strong><small>Understand the brief</small></div>
-        <div class="process-step"><span>02</span><strong>Design</strong><small>CAD, sizing & drawings</small></div>
-        <div class="process-step"><span>03</span><strong>Material</strong><small>Selection & feasibility</small></div>
-        <div class="process-step"><span>04</span><strong>Manufacture</strong><small>Fabrication & prototyping</small></div>
-        <div class="process-step"><span>05</span><strong>Integrate</strong><small>Assembly & fitment</small></div>
-        <div class="process-step"><span>06</span><strong>Validate</strong><small>Testing & refinement</small></div>
-      </div>
-      <div class="other-projects">
-        <div class="other-projects-media"><img src="assets/project-montage.svg" class="sprite-other" alt="THEIA research aircraft, rocket dimensional drawing, wave-energy CAD model and tail-sitter concept views" loading="lazy"></div>
-        <div class="other-projects-copy">
-          <article class="mini-project">
-            <div class="mini-top"><span>ACADEMIC MINI PROJECT</span><span>01</span></div>
-            <h3>Ocean Wave Energy Generator</h3>
-            <p>A small-scale electromagnetic demonstrator using a solenoid, copper wire and permanent/neodymium magnets. Waves were simulated manually in a tank, and the induced electrical response was observed using a galvanometer.</p>
-            <div class="tag-row"><span>Electromagnetics</span><span>Prototyping</span><span>CATIA</span></div>
-          </article>
-          <article class="mini-project">
-            <div class="mini-top"><span>ACADEMIC DESIGN STUDY</span><span>02</span></div>
-            <h3>Solid Model Rocket</h3>
-            <p>Completed preliminary sizing and a technical design report for a solid-model rocket, including body-tube, nose, fin and stability dimensions. The college cancelled the intended fabrication phase, so the work remained at design and documentation stage.</p>
-            <div class="tag-row"><span>Preliminary sizing</span><span>CG / CP study</span><span>Technical report</span></div>
-          </article>
-          <article class="mini-project">
-            <div class="mini-top"><span>FINAL-YEAR PROJECT · ONGOING</span><span>03</span></div>
-            <h3>Novel Tail-Sitter eVTOL</h3>
-            <p>A four-member final-year project. My current focus is avionics and project coordination. Detailed mechanical design contributions are expected to expand in a later phase; the concept views shown are team-level preliminary work, not a completed design deliverable by me.</p>
-            <div class="tag-row"><span>Avionics</span><span>Integration planning</span><span>Team coordination</span></div>
-          </article>
-          <article class="mini-project">
-            <div class="mini-top"><span>TEAM RESEARCH AIRCRAFT</span><span>04</span></div>
-            <h3>THEIA</h3>
-            <p>A Team ARCIS research aircraft developed in 2026 ahead of SAE Aero Design East. Included as part of the wider aircraft-development environment I contributed to, rather than as a standalone subsystem case study.</p>
-            <div class="tag-row"><span>Aircraft development</span><span>Team programme</span><span>2026</span></div>
-          </article>
+    <section class="aircraft-section" id="aircraft">
+      <div class="section-wrap">
+        <div class="section-intro-row compact">
+          <div><p class="eyebrow"><span class="section-num">02</span> Aircraft programmes</p><h2>Six airframes.<br><em>One evolving practice.</em></h2></div>
+          <p class="section-deck">A horizontal journey through Team ARCIS. Scroll to move across the aircraft programmes; each card separates my direct contribution from the wider team effort.</p>
+        </div>
+        <div class="aircraft-scroll-space" id="aircraft-journey">
+          <div class="aircraft-stage">
+            <div class="aircraft-stage-top"><span>TEAM ARCIS / AIRCRAFT ARCHIVE</span><strong id="aircraft-counter">01 <i>/</i> 06</strong></div>
+            <div class="aircraft-track-viewport"><div class="aircraft-list">
+              <article data-aircraft-card><div class="aircraft-art art-avalon"><img src="assets/avalon.webp" alt="AVALON Mark II and Mark III Team ARCIS aircraft"><span>MARK II — III</span></div><span class="aircraft-year">2024 / AIAA DBF</span><h3>AVALON</h3><p>Joined after Mark I. Supported assembly, fabrication activities, material procurement and logistics on Mark II and Mark III.</p><b>14th — Technical Design Report</b></article>
+              <article data-aircraft-card><div class="aircraft-art art-marut"><img src="assets/marut.webp" alt="MARUT aircraft alongside the SAE Aero Design West 2024 third-place Regular Class report award"><span>REGULAR CLASS</span></div><span class="aircraft-year">2024 / SAE WEST</span><h3>MARUT</h3><p>Contributed to assembly, fabrication support, material procurement and logistics alongside the wider aircraft team.</p><b>3rd — Regular Class Written Design Report</b></article>
+              <article data-aircraft-card><div class="aircraft-art art-athena"><img src="assets/athena-hero.webp" alt="ATHENA aircraft during field testing"><span>SUBSYSTEM DESIGN</span></div><span class="aircraft-year">2025 / AIAA DBF</span><h3>ATHENA</h3><p>Primary subsystem contributions: landing gear, wingtip pylons and X-1 retention/release mechanism.</p><b>21st — Technical Design Report</b></article>
+              <article class="aircraft-current" data-aircraft-card><div class="aircraft-art art-vayu"><img src="assets/vayu-hero.webp" alt="VAYU aircraft at SAE Aero Design East 2026"><span>VICE-CAPTAIN</span></div><span class="aircraft-year">2026 / SAE EAST</span><h3>VAYU</h3><p>Vice-Captain. Landing-gear design and integration, technical review, operations and team coordination.</p><b>12th — Overall team result</b></article>
+              <article data-aircraft-card><div class="aircraft-art art-alpha aircraft-art--drawing"><img src="assets/alpha-rotor-cover.webp" alt="ALPHA multirotor rotor-division design presentation cover"><span>ROTOR DIVISION</span></div><span class="aircraft-year">2024 / AEROTHON</span><h3>ALPHA</h3><p>Rotor Division. Designed the landing gear and payload-dropping mechanism; supported drawings and build fit-checks.</p><b>Mechanical subsystem design</b></article>
+              <article data-aircraft-card><div class="aircraft-art art-theia"><img src="assets/theia-center.webp" alt="THEIA research aircraft, framed centrally"><span>RESEARCH AIRCRAFT</span></div><span class="aircraft-year">2026 / RESEARCH</span><h3>THEIA</h3><p>Team ARCIS research aircraft developed ahead of SAE Aero Design East 2026. Included as part of the wider aircraft-development environment.</p><b>Research aircraft / team programme</b></article>
+            </div></div>
+            <div class="aircraft-stage-foot"><span>SCROLL TO TRAVEL THROUGH THE ARCHIVE</span><div class="aircraft-progress"><i id="aircraft-progress-fill"></i></div><span>06 AIRFRAMES</span></div>
+          </div>
         </div>
       </div>
-      <div class="taildragger-note">
-        <div class="taildragger-mark">CAD / CONCEPT</div>
-        <div><p class="micro-label">ADDITIONAL DESIGN STUDY</p><h3>Tail-dragger landing-gear concept</h3><p>I designed an alternative tail-dragger landing-gear concept during ATHENA development. It was not manufactured or used on the aircraft; the team proceeded with the nose-gear configuration instead. It is included as design exploration, not a flight-tested component.</p></div>
+    </section>
+
+    <section class="research-section section-wrap" id="approach">
+      <div class="section-intro-row">
+        <div><p class="eyebrow"><span class="section-num">03</span> Research, prototypes & ongoing work</p><h2>Curiosity beyond<br><em>the aircraft.</em></h2></div>
+        <p class="section-deck">A mix of academic experiments, design studies and an ongoing final-year project — with the maturity and ownership of each item stated clearly.</p>
+      </div>
+      <div class="research-gallery-label"><span>FIELD NOTES / 03 STUDIES</span><span>SCROLL TO EXPLORE ↘</span></div>
+      <div class="research-grid">
+        <article class="research-card research-wave">
+          <div class="research-art wave-gallery" data-carousel data-interval="3200"><span class="art-number">01</span><img data-carousel-image src="assets/wave-study-01.webp" alt="Ocean wave energy generator design view one"><div class="wave-gallery-controls"><button type="button" data-carousel-prev aria-label="Previous wave generator image">←</button><span data-carousel-count>01 / 05</span><button type="button" data-carousel-next aria-label="Next wave generator image">→</button></div><div hidden data-carousel-slides><span data-src="assets/wave-study-01.webp" data-alt="Ocean wave energy generator design view one"></span><span data-src="assets/wave-study-02.webp" data-alt="Ocean wave energy generator design view two"></span><span data-src="assets/wave-study-03.webp" data-alt="Ocean wave energy generator design view three"></span><span data-src="assets/wave-study-04.webp" data-alt="Ocean wave energy generator design view four"></span><span data-src="assets/wave-study-05.webp" data-alt="Ocean wave energy generator design view five"></span></div></div>
+          <div class="research-info"><span class="card-index">01 / ACADEMIC MINI PROJECT</span><h3>Ocean Wave Energy Generator</h3><p>A small-scale electromagnetic demonstrator using a solenoid, copper wire and permanent/neodymium magnets. Waves were simulated manually in a tank and the induced response was observed with a galvanometer.</p><div class="tags"><span>Prototyping</span><span>Electromagnetics</span></div></div>
+        </article>
+        <article class="research-card research-rocket">
+          <div class="research-art"><span class="art-number">02</span><img data-parallax="0.04" src="assets/rocket-in-hand.webp" alt="Vansh holding the solid model rocket during the academic design project"></div>
+          <div class="research-info"><span class="card-index">02 / ACADEMIC DESIGN STUDY</span><h3>Solid Model Rocket</h3><p>Completed preliminary sizing and a technical design report covering the nose, body tube, fin geometry and stability references. Fabrication was cancelled by the college, so the work remained at design and documentation stage.</p><div class="tags"><span>Preliminary sizing</span><span>CG / CP</span><span>Technical report</span></div></div>
+        </article>
+        <article class="research-card research-evtol">
+          <div class="research-art"><span class="art-number">03</span><img data-parallax="0.04" src="assets/tailsitter-concept-views.webp" alt="Team concept drawing of the novel tail-sitter eVTOL showing top and rear views"></div>
+          <div class="research-info"><span class="card-index">03 / FINAL-YEAR PROJECT · ONGOING</span><h3>Novel Tail-Sitter eVTOL</h3><p>A four-member final-year project. My current focus is avionics and project coordination; detailed mechanical design work will expand in a later phase. The concept image is team-level preliminary work.</p><div class="tags"><span>Avionics</span><span>Coordination</span><span>Integration planning</span></div></div>
+        </article>
+        
+      </div>
+      <div class="method-strip" id="process-strip" aria-label="Engineering process">
+        <div><span>01</span><b>Understand</b><small>Mission, constraints & interfaces</small></div>
+        <div><span>02</span><b>Develop</b><small>CAD, geometry & design options</small></div>
+        <div><span>03</span><b>Make</b><small>Materials, suppliers & fabrication</small></div>
+        <div><span>04</span><b>Integrate</b><small>Assembly, fit-up & testing</small></div>
+        <div><span>05</span><b>Refine</b><small>Feedback, repeatability & improvement</small></div>
+      </div>
+      <div class="process-quote" aria-label="Engineering philosophy">
+        <span class="process-quote-index">A WORKING PRINCIPLE / 01</span>
+        <p>Good design is not finished<br>when the model <em>looks right.</em></p>
+        <span class="process-quote-foot">IT HAS TO FIT · FUNCTION · SURVIVE · REPEAT</span>
+        <div class="quote-drawing" aria-hidden="true"><svg viewBox="0 0 420 150" fill="none"><path d="M5 112H415M30 112V85H120V112M160 112V43H250V112M286 112V72H386V112" stroke="currentColor" stroke-width="1.4"/><path d="M120 85L160 43M250 43L286 72" stroke="currentColor" stroke-width="1" stroke-dasharray="4 5"/><circle cx="75" cy="85" r="5" fill="currentColor"/><circle cx="205" cy="43" r="5" fill="currentColor"/><circle cx="336" cy="72" r="5" fill="currentColor"/><path d="M28 128H392M28 124V132M392 124V132" stroke="currentColor" stroke-width="1"/><text x="210" y="144" fill="currentColor" font-size="8" text-anchor="middle" letter-spacing="2">ITERATE / VERIFY / IMPROVE</text></svg></div>
       </div>
     </section>
 
     <section class="about-section" id="about">
-      <div class="about-copy">
-        <p class="eyebrow dark-eyebrow">08 / About</p>
-        <h2>A practical<br>mechanical mindset.</h2>
-        <p class="about-lede">I am a Mechanical Engineering undergraduate at Dayananda Sagar College of Engineering, graduating in 2027. My interests span mechanical design, aerospace systems, product development and hands-on engineering — from research and CAD to manufacturing, assembly and testing.</p>
-        <p>I am comfortable moving between CAD, drawing release, supplier conversations, fabrication, assembly and test feedback. Team ARCIS has given me experience across aircraft programmes and competition operations; my industrial R&D internship added experience in product development and outsourced manufacturing.</p>
-        <div class="about-education"><span class="micro-label">EDUCATION</span><strong>B.E. Mechanical Engineering</strong><span>Dayananda Sagar College of Engineering · 2023–2027</span><span>CGPA: 7.29</span></div>
-      </div>
-      <div class="about-details">
-        <div class="detail-block"><span class="micro-label">CORE TOOLS</span><div class="skill-list"><span>CATIA V5</span><span>CATIA V6</span><span>SolidWorks</span><span>Autodesk Inventor</span><span>Fusion 360</span><span>ANSYS · basic</span></div></div>
-        <div class="detail-block"><span class="micro-label">ENGINEERING PRACTICE</span><div class="skill-list"><span>Part & assembly design</span><span>Sheet-metal design</span><span>Mechanism design</span><span>Material selection</span><span>3D printing</span><span>Laser cutting & bending</span><span>Fabrication & fit-up</span><span>Integration & testing</span></div></div>
-        <div class="detail-block role-block"><span class="micro-label">TEAM ARCIS</span><strong>Vice-Captain · 2025–2026</strong><p>Part of the leadership group, overseeing daily operations and department coordination alongside technical review, inspections, documentation, logistics, procurement and external engagements.</p></div>
-        <div class="detail-block"><span class="micro-label">PROFESSIONAL EXPERIENCE</span><strong>Mechanical R&D Intern</strong><p>Elemelo e-Refresh Private Limited · Product Design & Development<br>Jul 2025 – Nov 2026</p></div>
+      <div class="section-wrap about-grid">
+        <div class="about-main">
+          <p class="eyebrow"><span class="section-num">04</span> About</p>
+          <h2>Comfortable at the<br><em>drawing board and workbench.</em></h2>
+          <p class="about-lede">I am a Mechanical Engineering undergraduate at Dayananda Sagar College of Engineering, graduating in 2027. I am interested in work that brings together mechanical design, aerospace systems, product development and hands-on engineering.</p>
+          <p>My experience spans CATIA modelling, drawing release, material selection, supplier coordination, fabrication, assembly and test feedback. Team ARCIS has given me an environment to work across aircraft programmes and competition operations; my industrial R&D internship has added product-development experience.</p>
+          <div class="education-block"><span class="micro">EDUCATION</span><strong>B.E. Mechanical Engineering</strong><span>Dayananda Sagar College of Engineering · 2023–2027</span><span>CGPA 7.29</span></div>
+        </div>
+        <div class="about-detail">
+          <div class="profile-motion-panel" aria-label="Engineering work across design, build and validation">
+            <div class="profile-motion-top"><span>WORKING RANGE</span><span>MECHANICAL × AEROSPACE</span></div>
+            <div class="profile-motion-stage">
+              <span class="profile-axis axis-x">X / DESIGN</span><span class="profile-axis axis-y">Y / BUILD</span>
+              <div class="profile-blueprint"><svg viewBox="0 0 460 230" fill="none" aria-hidden="true"><path d="M20 115H440M230 15V215" stroke="currentColor" stroke-width="1" stroke-dasharray="3 6"/><path d="M85 155L160 80L230 113L310 55L378 134L310 180L230 113L160 180Z" stroke="currentColor" stroke-width="1.3"/><path d="M160 80L160 180M310 55V180M85 155H378" stroke="currentColor" stroke-width="1"/><circle cx="230" cy="113" r="19" stroke="currentColor" stroke-width="1.5"/><circle cx="85" cy="155" r="4" fill="currentColor"/><circle cx="160" cy="80" r="4" fill="currentColor"/><circle cx="310" cy="55" r="4" fill="currentColor"/><circle cx="378" cy="134" r="4" fill="currentColor"/><path d="M230 94V132M211 113H249" stroke="currentColor" stroke-width="1"/></svg></div>
+              <div class="profile-float float-a">CAD / CAE</div><div class="profile-float float-b">FABRICATION</div><div class="profile-float float-c">INTEGRATION</div>
+            </div>
+            <div class="profile-motion-bottom"><strong>01—04</strong><span>FROM FIRST GEOMETRY TO FIELD FEEDBACK</span></div>
+          </div>
+          <div class="detail-group"><span class="micro">CAD / CAE</span><div class="skill-pills"><span>CATIA V5</span><span>CATIA V6</span><span>SolidWorks</span><span>Autodesk Inventor</span><span>Fusion 360</span><span>ANSYS · basic</span></div></div>
+          <div class="detail-group"><span class="micro">ENGINEERING PRACTICE</span><div class="skill-pills"><span>Part & assembly design</span><span>Sheet-metal design</span><span>Mechanism design</span><span>Reverse engineering</span><span>3D printing</span><span>Laser cutting & bending</span><span>Fabrication & fit-up</span><span>Integration & testing</span></div></div>
+          <div class="detail-group"><span class="micro">TEAM ARCIS</span><strong>Vice-Captain · SAE Aero Design East 2026</strong><p>Part of the leadership group, handling team-wide manufacturing responsibilities and coordination while aligning department supervisors across fabrication, procurement, assembly and build execution, alongside operations, technical reviews, inspections, documentation, logistics and external engagements.</p></div>
+          <div class="detail-group"><span class="micro">INDUSTRIAL EXPERIENCE</span><strong>Mechanical R&D Intern</strong><p>Elemelo e-Refresh Private Limited<br>Product Design & Development · Jul 2025 – Nov 2026</p></div>
+        </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="contact-mark">VH<span>.</span></div>
-      <p class="eyebrow">09 / Contact</p>
-      <h2>Let's build something<br><em>that works.</em></h2>
-      <p class="contact-lede">Open to mechanical design, product development, aerospace, manufacturing and hands-on engineering opportunities.</p>
-      <div class="contact-actions">
-        <a class="button button-light" href="mailto:vanshjaincoc@gmail.com">vanshjaincoc@gmail.com <span aria-hidden="true">↗</span></a>
-        <a class="contact-secondary" href="tel:+919686307618">+91 96863 07618 <span aria-hidden="true">↗</span></a>
-        <a class="contact-secondary" href="https://www.linkedin.com/in/vansh-h-jain/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a class="contact-secondary" href="https://github.com/121Vansh55" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    <div class="closing-manifesto" aria-label="Engineering approach"><span>DESIGN</span><i>·</i><span>MAKE</span><i>·</i><span>INTEGRATE</span><i>·</i><span>REFINE</span></div>
+        <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <p class="eyebrow"><span class="section-num">05</span> Contact</p>
+        <h2>Let's make the<br><em>next thing work.</em></h2>
+        <p>Open to opportunities across mechanical design, product development, aerospace, manufacturing and hands-on engineering.</p>
+        <div class="contact-links">
+          <a class="contact-email" href="mailto:vanshjaincoc@gmail.com">vanshjaincoc@gmail.com <span>↗</span></a>
+          <a href="tel:+919686307618">+91 96863 07618 <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/vansh-h-jain/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/121Vansh55" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+        </div>
+        <div class="contact-footer"><span>BENGALURU, INDIA</span><span>MECHANICAL DESIGN / AEROSPACE / PRODUCT DEVELOPMENT</span><span>© <span id="year"></span> VANSH H. JAIN</span></div>
       </div>
-      <div class="contact-bottom"><span>BENGALURU, INDIA</span><span>MECHANICAL DESIGN / AEROSPACE / PRODUCT DEVELOPMENT</span><span>© <span id="year"></span> VANSH H. JAIN</span></div>
     </section>
   </main>
-
-  <footer class="site-footer"><span>Designed & engineered by Vansh H. Jain</span><a href="#top">Back to top ↑</a></footer>
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">×</button>
-    <figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
-  </div>
-  <script src="script.js"></script>
+  <footer class="footer"><span>VH. / Engineering Portfolio</span><a href="#home">Back to top ↑</a></footer>
+  <script src="portfolio.js"></script>
 </body>
 </html>
