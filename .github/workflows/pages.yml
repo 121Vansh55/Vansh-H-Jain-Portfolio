@@ -26,6 +26,14 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Install Version 07 image assets
+        run: |
+          if [ -f preview-v7-assets.zip ]; then
+            unzip -oq preview-v7-assets.zip -d preview-v7/
+            rm preview-v7-assets.zip
+          else
+            echo "::warning::Version 07 image archive is not present yet; earlier portfolio versions remain available."
+          fi
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
