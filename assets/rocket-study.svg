@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-label="Explanatory side view of the solid-model rocket design study showing nose, body tube, fins, CG and CP">
+<defs><pattern id="r" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#dce5df"/></pattern></defs><rect width="1100" height="520" fill="#f2f5f1"/><rect width="1100" height="520" fill="url(#r)"/>
+<text x="52" y="55" font-family="monospace" font-size="20" fill="#5c7b80" letter-spacing="2">SOLID MODEL ROCKET / PRELIMINARY DESIGN STUDY</text>
+<g transform="translate(0,55)">
+<path d="M110 215Q165 145 245 150H830V280H245Q165 285 110 215Z" fill="#d5e0da" stroke="#294d5b" stroke-width="5"/>
+<path d="M820 150L900 100L930 100L890 215L930 330L900 330L820 280" fill="#b9ccc4" stroke="#294d5b" stroke-width="5"/>
+<path d="M260 150V280M820 150V280" stroke="#5b969b" stroke-width="3" stroke-dasharray="7 6"/>
+<rect x="510" y="150" width="80" height="130" fill="#eef2ef" stroke="#294d5b" stroke-width="3"/>
+<circle cx="490" cy="215" r="10" fill="#316b83"/><circle cx="690" cy="215" r="10" fill="#5b969b"/>
+<path d="M490 195V110H430M690 195V90H750" fill="none" stroke="#5b8a8c" stroke-width="2"/>
+<path d="M110 215H65M930 215H990" stroke="#294d5b" stroke-width="4"/>
+<path d="M110 350H930M110 340V360M930 340V360" stroke="#8aa6a2" stroke-width="2"/>
+</g>
+<g font-family="monospace" font-size="16" fill="#365967"><text x="355" y="150">CG</text><text x="760" y="128">CP</text><text x="500" y="430" text-anchor="middle">NOSE · BODY TUBE · TRAPEZOIDAL FINS</text></g>
+<g font-family="monospace" font-size="12" fill="#71878a"><text x="500" y="463" text-anchor="middle">SIZING AND DESIGN REPORT COMPLETED · FABRICATION NOT CARRIED OUT</text></g>
+</svg>
