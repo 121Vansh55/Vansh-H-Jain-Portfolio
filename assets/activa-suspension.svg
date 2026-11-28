@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" role="img" aria-label="Explanatory technical view of the Honda Activa front suspension assembly">
+<defs><pattern id="a" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#dce5df"/></pattern></defs><rect width="1000" height="720" fill="#f2f5f1"/><rect width="1000" height="720" fill="url(#a)"/>
+<text x="55" y="55" font-family="monospace" font-size="20" fill="#5c7b80" letter-spacing="2">HONDA ACTIVA / FRONT SUSPENSION</text>
+<g transform="translate(70,90)">
+<path d="M160 60H770V118H160Z" fill="#d5dfd9" stroke="#294d5b" stroke-width="5"/>
+<path d="M270 118L205 530H305L360 118M610 118L665 530H765L700 118" fill="#dce5df" stroke="#294d5b" stroke-width="6"/>
+<path d="M310 140L280 485M660 140L690 485" stroke="#5b969b" stroke-width="8"/>
+<path d="M385 140V380M585 140V380" stroke="#294d5b" stroke-width="12"/>
+<path d="M425 165L410 185L440 205L410 225L440 245L410 265L440 285L410 305L440 325L410 345L425 365" fill="none" stroke="#5b969b" stroke-width="9" stroke-linejoin="round"/>
+<path d="M545 165L530 185L560 205L530 225L560 245L530 265L560 285L530 305L560 325L530 345L545 365" fill="none" stroke="#5b969b" stroke-width="9" stroke-linejoin="round"/>
+<path d="M270 530H305M665 530H765" stroke="#294d5b" stroke-width="12"/>
+<path d="M160 60V18H770V60" fill="none" stroke="#294d5b" stroke-width="5"/>
+<path d="M230 560H740" stroke="#9cb2aa" stroke-width="2" stroke-dasharray="8 8"/>
+</g>
+<g fill="none" stroke="#5b8a8c" stroke-width="2"><path d="M495 260L850 185H930M500 415L830 480H930M300 230L120 185H55"/></g>
+<g font-family="monospace" font-size="16" fill="#365967"><text x="815" y="165">SPRING / INNER MEMBER</text><text x="805" y="510">LOWER FORK / AXLE END</text><text x="55" y="165">UPPER BRIDGE</text></g>
+<g font-family="monospace" font-size="13" fill="#71878a"><text x="500" y="670" text-anchor="middle">INDIVIDUAL PART MODELLING → ASSEMBLY → DRAWING VIEWS</text></g>
+</svg>
