@@ -28,8 +28,8 @@ jobs:
       - name: Install optimized portfolio image assets
         run: |
           mkdir -p assets
-          unzip -oq preview-v7-assets.zip -d .
           unzip -oq preview-v7-asset-updates-final.zip -d .
+          unzip -oq preview-v7-assets.zip -d .
           rm -f preview-v7-assets.zip preview-v7-asset-updates-final.zip
       - name: Restore compressed portfolio stylesheet
         run: |

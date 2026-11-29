@@ -1315,3 +1315,52 @@ body{background:var(--v5-paper);color:var(--v5-ink)}
  .gallery-card-copy strong{font-size:10px}
  .gallery-card-copy span{font-size:7px}
 }
+
+/* Homepage full-image hero and sequential VAYU / ATHENA scrollytelling */
+.hero.hero-fullbleed{position:relative!important;display:block!important;width:100%!important;max-width:none!important;height:calc(100svh - 78px)!important;min-height:600px!important;max-height:none!important;margin:0!important;padding:0!important;overflow:hidden!important;background:#d8ddd9!important}
+.hero-fullbleed .hero-background{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 52%;display:block;filter:none!important;transform:none!important}
+.hero-fullbleed .hero-background-wash{position:absolute;inset:0;background:linear-gradient(180deg,rgba(245,247,243,.24) 0%,rgba(245,247,243,.06) 22%,transparent 44%,rgba(10,25,32,.12) 100%);pointer-events:none}
+.hero-fullbleed .hero-copy{position:absolute;z-index:3;left:50%;top:3.5%;translate:-50% 0;width:min(760px,82vw);padding:0!important;margin:0!important;text-align:center;display:flex;flex-direction:column;align-items:center;background:transparent!important}
+.hero-fullbleed .hero-copy:after{display:none!important}
+.hero-fullbleed .eyebrow{margin:0 0 6px!important;padding:0;border:0;background:none;color:#304d5a!important;font:600 9px/1.4 "DM Mono",monospace!important;letter-spacing:.13em;text-transform:uppercase}
+.hero-fullbleed h1{font:800 clamp(34px,4.1vw,56px)/1.02 Manrope,sans-serif!important;letter-spacing:-.065em!important;color:#172c38!important;margin:0 0 8px!important;text-shadow:0 1px 10px rgba(255,255,255,.38)}
+.hero-fullbleed h1 em{font:italic 500 1em Georgia,serif;color:#285f8b}
+.hero-fullbleed .hero-intro{max-width:650px!important;margin:0 auto!important;color:#29424e!important;font:500 clamp(11px,1vw,13px)/1.5 "DM Sans",sans-serif!important;text-shadow:0 1px 10px rgba(255,255,255,.38)}
+.hero-fullbleed .hero-footer{position:absolute;z-index:4;left:0;right:0;bottom:0;width:100%;margin:0;padding:13px max(28px,calc((100vw - var(--max))/2)) 15px!important;border-top:1px solid rgba(255,255,255,.38)!important;color:#fff!important;background:linear-gradient(180deg,transparent,rgba(9,24,32,.5))!important}
+.hero-fullbleed .hero-footer a{color:#fff!important}.hero-fullbleed .hero-footer a span{color:#b7d4d0!important}
+.hero-fullbleed .hero-capabilities,.hero-fullbleed .hero-actions,.hero-fullbleed .hero-visual,.hero-fullbleed .hero-slide-controls{display:none!important}
+@media(max-width:680px){.hero.hero-fullbleed{height:calc(100svh - 68px)!important;min-height:560px!important}.hero-fullbleed .hero-copy{top:3%;width:90vw}.hero-fullbleed .eyebrow{font-size:7px!important;letter-spacing:.08em}.hero-fullbleed h1{font-size:clamp(32px,9vw,45px)!important}.hero-fullbleed .hero-intro{font-size:11px!important;max-width:92%}.hero-fullbleed .hero-footer{padding:10px 18px 12px!important;font-size:7px}}
+
+/* Each chapter pins a complete aircraft photograph while its copy fades over that same image. */
+.immersive-scroll{position:relative;height:175svh;margin:0 calc((100% - 100vw)/2);width:100vw;background:#142d3b;color:#f5f1e8;isolation:isolate}
+.immersive-stage{position:sticky;top:78px;height:calc(100svh - 78px);min-height:560px;overflow:hidden;background:#142d3b;isolation:isolate}
+.immersive-photo{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;object-position:center;background:#142d3b;transform:scale(var(--story-image-scale,1.015));will-change:transform}
+.immersive-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(7,22,32,.46) 0%,rgba(7,22,32,.14) 42%,rgba(7,22,32,.02) 75%),linear-gradient(0deg,rgba(7,22,32,.24),transparent 30%)}
+.immersive-stage-meta{position:absolute;z-index:4;left:clamp(20px,4vw,60px);right:clamp(20px,4vw,60px);top:22px;display:flex;justify-content:space-between;gap:16px;color:#f4f4ed;font:9px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 5px #081c27}
+.immersive-copy{position:absolute;z-index:5;left:clamp(22px,5.5vw,82px);top:13%;width:min(42vw,560px);padding:24px 26px;color:#f8f7f0;background:linear-gradient(135deg,rgba(10,29,41,.88),rgba(10,29,41,.58));border-left:2px solid #9abfc1;backdrop-filter:blur(7px);opacity:var(--story-copy-opacity,0);transform:translateY(var(--story-copy-y,22px));will-change:opacity,transform}
+.immersive-kicker{font:9px "DM Mono",monospace;letter-spacing:.13em;color:#a9c7c5;margin:0 0 14px;text-transform:uppercase}
+.immersive-copy h2{font:800 clamp(31px,4vw,58px)/.98 Manrope,sans-serif;letter-spacing:-.065em;margin:0 0 15px;color:#f7f5ee}
+.immersive-copy h2 em{font:italic 500 1em Georgia,serif;color:#b4d0d0}
+.immersive-copy p:not(.immersive-kicker){font:400 13px/1.75 "DM Sans",sans-serif;color:#e0e7e4;max-width:480px;margin:0}
+.immersive-stat{display:flex;align-items:center;gap:14px;margin-top:20px;padding-top:14px;border-top:1px solid #ffffff40}
+.immersive-stat strong{font:800 40px Manrope;color:#f5f1e8;letter-spacing:-.06em}.immersive-stat sup{font-size:16px}
+.immersive-stat span{font:8px/1.7 "DM Mono",monospace;letter-spacing:.09em;color:#c6d5d1}
+.immersive-copy a{display:inline-flex;gap:12px;margin-top:20px;color:#d8e9e4;font:600 9px "DM Mono",monospace;letter-spacing:.1em}
+.immersive-scroll-cue{position:absolute;z-index:5;right:clamp(20px,4vw,60px);bottom:23px;color:#f4f4ed;font:8px "DM Mono",monospace;letter-spacing:.15em}.immersive-scroll-cue span{padding-left:10px}
+.immersive-athena .immersive-copy{left:auto;right:clamp(22px,5.5vw,82px);top:12%;width:min(40vw,530px)}
+.immersive-athena .immersive-shade{background:linear-gradient(270deg,rgba(7,22,32,.50) 0%,rgba(7,22,32,.14) 45%,rgba(7,22,32,.01) 78%),linear-gradient(0deg,rgba(7,22,32,.18),transparent 30%)}
+@media(max-width:850px){.immersive-scroll{height:155svh}.immersive-stage{top:68px;height:calc(100svh - 68px);min-height:530px}.immersive-copy,.immersive-athena .immersive-copy{left:18px;right:18px;top:auto;bottom:10%;width:auto;max-width:560px;padding:18px 20px}.immersive-stage-meta{top:15px;font-size:7px}.immersive-photo{object-position:center}}
+@media(max-width:560px){.immersive-scroll{height:145svh}.immersive-stage{min-height:500px}.immersive-copy,.immersive-athena .immersive-copy{left:12px;right:12px;bottom:8%;padding:15px 16px}.immersive-copy h2{font-size:30px}.immersive-copy p:not(.immersive-kicker){font-size:11px;line-height:1.55}.immersive-stat{margin-top:12px;padding-top:9px}.immersive-stat strong{font-size:31px}.immersive-stage-meta{left:13px;right:13px;font-size:6px;letter-spacing:.08em}}
+
+/* Written cases and closing aircraft evidence always show complete photographs. */
+.work-section{padding-top:0!important}
+.case-vayu,.case-athena{display:grid!important;grid-template-columns:1fr!important;gap:0!important}
+.case-vayu .case-visual,.case-athena .case-visual{order:0!important;width:100%;height:clamp(340px,54vw,690px);min-height:340px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#e9eee9;border:1px solid #d5ded9}
+.case-vayu .case-visual img,.case-athena .case-visual img{display:block;width:100%;height:100%;object-fit:contain!important;object-position:center;background:#e9eee9;filter:none!important}
+.case-vayu .case-content,.case-athena .case-content{grid-column:1/-1;max-width:980px;width:100%;margin:40px auto 66px;padding:0 26px}
+.case-athena .case-content{margin-top:36px}
+.subsystem-gallery-image{background:#edf0eb!important;overflow:hidden}
+.subsystem-gallery-image img{width:100%;height:100%;object-fit:contain!important;object-position:center;background:#edf0eb}
+.athena-field-portrait{background:#e9eee9!important}
+.athena-field-portrait img{object-fit:contain!important;object-position:center;background:#e9eee9}
+@media(max-width:680px){.case-vayu .case-visual,.case-athena .case-visual{height:clamp(230px,63vw,420px);min-height:230px}.case-vayu .case-content,.case-athena .case-content{padding:0 18px;margin:28px auto 45px}}

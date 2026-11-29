@@ -364,3 +364,26 @@
   galleryLightboxClose?.addEventListener("click", closeGalleryLightbox);
   galleryLightbox?.addEventListener("click", event => { if (event.target === galleryLightbox) closeGalleryLightbox(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape") closeGalleryLightbox(); });
+
+/* Sequential VAYU and ATHENA scroll-copy reveals. */
+(() => {
+  const stories=[...document.querySelectorAll("[data-scroll-story]")];
+  if(!stories.length)return;
+  const clamp=v=>Math.max(0,Math.min(1,v));
+  const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t)};
+  let queued=false;
+  const update=()=>{
+    for(const section of stories){
+      const copy=section.querySelector(".immersive-copy"),photo=section.querySelector(".immersive-photo");
+      if(!copy)continue;
+      const rect=section.getBoundingClientRect(),travel=Math.max(1,section.offsetHeight-innerHeight);
+      const p=clamp(-rect.top/travel),reveal=smooth(.10,.34,p),hold=1-smooth(.88,1,p);
+      copy.style.setProperty("--story-copy-opacity",(reveal*hold).toFixed(3));
+      copy.style.setProperty("--story-copy-y",((1-reveal)*24).toFixed(1)+"px");
+      if(photo)photo.style.setProperty("--story-image-scale",(1.015-.015*smooth(0,.85,p)).toFixed(3));
+    }
+    queued=false;
+  };
+  const request=()=>{if(!queued){queued=true;requestAnimationFrame(update)}};
+  addEventListener("scroll",request,{passive:true});addEventListener("resize",request);update();
+})();
