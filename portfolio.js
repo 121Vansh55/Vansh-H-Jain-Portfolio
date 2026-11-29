@@ -168,6 +168,8 @@
       stage.style.setProperty("--chapter-scale", (1.12 - .12 * settle).toFixed(3));
       stage.style.setProperty("--chapter-art-opacity", (.42 + .58 * smooth(.08,.56,p)).toFixed(3));
       stage.style.setProperty("--chapter-copy-opacity", reveal.toFixed(3));
+      stage.style.setProperty("--chapter-title-opacity", smooth(.16,.5,p).toFixed(3));
+      stage.style.setProperty("--chapter-body-opacity", smooth(.28,.62,p).toFixed(3));
       stage.style.setProperty("--chapter-copy-y", ((1 - reveal) * 30).toFixed(1) + "px");
       stage.style.setProperty("--chapter-step-opacity", smooth(.35,.68,p).toFixed(3));
       stage.style.setProperty("--chapter-step-y", ((1 - smooth(.35,.68,p)) * 12).toFixed(1) + "px");
@@ -318,7 +320,6 @@
     show(0);
     start();
   });
-})();
 
   // Separate gallery page: accessible image lightbox.
   const galleryLightbox = $("#gallery-lightbox");
@@ -348,6 +349,7 @@
   galleryLightboxClose?.addEventListener("click", closeGalleryLightbox);
   galleryLightbox?.addEventListener("click", event => { if (event.target === galleryLightbox) closeGalleryLightbox(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape") closeGalleryLightbox(); });
+})();
 
 /* Focused image carousels for Activa component groups and ALPHA drawing sheets. */
 (() => {
@@ -366,7 +368,7 @@
       const item=slides[index];
       image.src=item.dataset.src;
       image.alt=item.dataset.alt||"";
-      image.classList.toggle("detail-zoom",item.dataset.zoom==="true");
+      image.classList.toggle("is-small",item.dataset.small==="true");
       if(count)count.textContent=String(index+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0");
       if(progress)progress.style.width=((index+1)/slides.length*100)+"%";
     };
