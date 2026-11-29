@@ -112,62 +112,45 @@
   if (slideButtons.length) showSlide(0);
   resumeSlides();
 
-  // A single pinned stage connects the VAYU field scene to the ATHENA mechanism scene.
-  const cinematicJourney = $(".cinematic-journey");
-  const vayuScene = $("[data-journey-scene='vayu']");
-  const athenaScene = $("[data-journey-scene='athena']");
+  // Independent V7-style pinned field studies: VAYU first, ATHENA next.
+  const cinematicJourneys = $$(".cinematic-journey[data-journey-section]");
   let journeyQueued = false;
   const clamp01 = value => Math.max(0, Math.min(1, value));
   const smooth = (a, b, x) => {
     const t = clamp01((x - a) / (b - a));
     return t * t * (3 - 2 * t);
   };
-  const updateCinematicJourney = () => {
-    if (!cinematicJourney) return;
-    const rect = cinematicJourney.getBoundingClientRect();
-    const distance = Math.max(1, cinematicJourney.offsetHeight - innerHeight);
-    const p = reduce ? 1 : clamp01(-rect.top / distance);
+  const updateCinematicJourneys = () => {
+    cinematicJourneys.forEach(section => {
+      const scene = $(".journey-scene", section);
+      const copy = $(".journey-scene-copy", section);
+      if (!scene || !copy) return;
+      const rect = section.getBoundingClientRect();
+      const distance = Math.max(1, section.offsetHeight - innerHeight);
+      const p = reduce ? 1 : clamp01(-rect.top / distance);
+      const copyIn = smooth(.035, .16, p);
+      const copyOut = 1 - smooth(.92, .995, p);
 
-    // Scenes overlap for a soft dissolve rather than ending one sticky section
-    // and abruptly starting another.
-    const transition = smooth(.43, .62, p);
-    const vayuCopyIn = smooth(.035, .16, p);
-    const vayuCopyOut = 1 - smooth(.40, .55, p);
-    const athenaCopyIn = smooth(.54, .72, p);
-
-    if (vayuScene) {
-      vayuScene.style.setProperty("--scene-opacity", (1 - transition).toFixed(3));
-      vayuScene.style.setProperty("--scene-scale", (1.075 - .075 * smooth(0,.56,p)).toFixed(3));
-      vayuScene.style.setProperty("--scene-copy-opacity", (vayuCopyIn * vayuCopyOut).toFixed(3));
-      vayuScene.style.setProperty("--scene-copy-y", ((1 - vayuCopyIn) * 25 + smooth(.40,.56,p) * 12).toFixed(1) + "px");
-    }
-    if (athenaScene) {
-      athenaScene.style.setProperty("--scene-opacity", transition.toFixed(3));
-      athenaScene.style.setProperty("--scene-scale", (1.11 - .11 * smooth(.42,.78,p)).toFixed(3));
-      athenaScene.style.setProperty("--scene-copy-opacity", athenaCopyIn.toFixed(3));
-      athenaScene.style.setProperty("--scene-copy-y", ((1 - athenaCopyIn) * 27).toFixed(1) + "px");
-    }
-
-    const progressVayu = document.querySelector(".journey-progress-vayu");
-    const progressAthena = document.querySelector(".journey-progress-athena");
-    const progressBar = document.querySelector(".journey-progress i");
-    if (progressVayu) progressVayu.style.setProperty("--segment-progress", clamp01(p / .56).toFixed(3));
-    if (progressAthena) progressAthena.style.setProperty("--segment-progress", clamp01((p - .44) / .56).toFixed(3));
-    if (progressBar) progressBar.style.transform = "scaleX(" + p.toFixed(3) + ")";
+      // Keep one full-screen field photograph in place for the whole pinned chapter.
+      scene.style.setProperty("--scene-opacity", "1");
+      scene.style.setProperty("--scene-scale", (1.075 - .075 * smooth(0,.9,p)).toFixed(3));
+      copy.style.setProperty("--scene-copy-opacity", (reduce ? 1 : copyIn * copyOut).toFixed(3));
+      copy.style.setProperty("--scene-copy-y", (reduce ? 0 : (1 - copyIn) * 25).toFixed(1) + "px");
+    });
     journeyQueued = false;
   };
   const requestJourneyUpdate = () => {
     if (!journeyQueued) {
       journeyQueued = true;
-      requestAnimationFrame(updateCinematicJourney);
+      requestAnimationFrame(updateCinematicJourneys);
     }
   };
-  if (cinematicJourney) {
+  if (cinematicJourneys.length) {
     if (!reduce) {
       addEventListener("scroll", requestJourneyUpdate, {passive:true});
       addEventListener("resize", requestJourneyUpdate);
     }
-    updateCinematicJourney();
+    updateCinematicJourneys();
   }
 
   // Activa and Alpha arrive as matching full-screen technical chapters.
@@ -364,26 +347,3 @@
   galleryLightboxClose?.addEventListener("click", closeGalleryLightbox);
   galleryLightbox?.addEventListener("click", event => { if (event.target === galleryLightbox) closeGalleryLightbox(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape") closeGalleryLightbox(); });
-
-/* Sequential VAYU and ATHENA scroll-copy reveals. */
-(() => {
-  const stories=[...document.querySelectorAll("[data-scroll-story]")];
-  if(!stories.length)return;
-  const clamp=v=>Math.max(0,Math.min(1,v));
-  const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t)};
-  let queued=false;
-  const update=()=>{
-    for(const section of stories){
-      const copy=section.querySelector(".immersive-copy"),photo=section.querySelector(".immersive-photo");
-      if(!copy)continue;
-      const rect=section.getBoundingClientRect(),travel=Math.max(1,section.offsetHeight-innerHeight);
-      const p=clamp(-rect.top/travel),reveal=smooth(.10,.34,p),hold=1-smooth(.88,1,p);
-      copy.style.setProperty("--story-copy-opacity",(reveal*hold).toFixed(3));
-      copy.style.setProperty("--story-copy-y",((1-reveal)*24).toFixed(1)+"px");
-      if(photo)photo.style.setProperty("--story-image-scale",(1.015-.015*smooth(0,.85,p)).toFixed(3));
-    }
-    queued=false;
-  };
-  const request=()=>{if(!queued){queued=true;requestAnimationFrame(update)}};
-  addEventListener("scroll",request,{passive:true});addEventListener("resize",request);update();
-})();
