@@ -30,7 +30,7 @@
 
   <main id="home">
     <section class="hero hero-fullbleed" id="home" aria-label="Introduction">
-<img class="hero-background" src="assets/hero-vansh-aircraft.webp" alt="Vansh with the aircraft on the runway">
+<img class="hero-background" src="assets/vayu-hero.webp" alt="Vansh with the VAYU aircraft at the field">
 <div class="hero-background-wash" aria-hidden="true"></div>
 <div class="hero-copy">
 <p class="eyebrow">MECHANICAL ENGINEERING · AEROSPACE · PRODUCT DEVELOPMENT</p>
@@ -77,10 +77,6 @@
 
 <section class="work-section section-wrap" id="work">
       <article class="case case-vayu" id="case-vayu">
-        <div class="case-visual vayu-visual">
-          <img src="assets/vayu-case.webp" alt="Vansh with the VAYU aircraft at SAE Aero Design East 2026" data-parallax="0.08">
-          <div class="visual-foot"><span>01 / VAYU</span><span>SAE AERO DESIGN EAST · 2026</span></div>
-        </div>
         <div class="case-content">
           <div class="case-kicker"><span>01</span><i></i><span>Aircraft development / integration</span><time>2026</time></div>
           <h3>VAYU <small>Landing gear & aircraft integration</small></h3>
@@ -177,11 +173,17 @@
           </div>
         </article>
       </section>
-      <section class="athena-field-portrait" aria-label="ATHENA aircraft field photograph">
-        <img src="assets/athena-ambient.webp" alt="Vansh standing beside the ATHENA aircraft on the runway in the evening light">
-        <div class="athena-field-caption"><span>ATHENA / FIELD STUDY</span><span>AIAA DESIGN / BUILD / FLY · 2025</span></div>
-      </section>
-      <section class="chapter-bridge chapter-bridge-activa" data-chapter="activa" aria-label="Honda Activa reverse engineering chapter">
+      <section class="cinematic-journey cinematic-single cinematic-single-athena-finale" id="athena-airframe-finale" aria-label="ATHENA complete aircraft">
+  <div class="cinematic-journey-stage">
+    <article class="journey-scene journey-scene-athena-finale">
+      <img class="journey-scene-image" src="assets/athena-hero.webp" alt="ATHENA aircraft with its full wingspan visible at AIAA Design Build Fly 2025">
+      <div class="journey-scene-shade"></div>
+      <div class="journey-scene-meta"><span>ATHENA / COMPLETE AIRFRAME</span><span>AIAA DESIGN / BUILD / FLY · 2025</span></div>
+    </article>
+  </div>
+</section>
+
+<section class="chapter-bridge chapter-bridge-activa" data-chapter="activa" aria-label="Honda Activa reverse engineering chapter">
         <div class="chapter-bridge-stage">
           <div class="chapter-bridge-art"><img src="assets/activa-assembly.webp" alt="CATIA V5 assembly model of the replicated Honda Activa front suspension"></div>
           <div class="chapter-bridge-grid" aria-hidden="true"></div>
@@ -219,20 +221,57 @@
         </div>
       </article>
 
-      <section class="activa-parts-showcase" aria-label="Honda Activa suspension individual component models">
-        <div class="activa-parts-heading"><span>03A / COMPONENT BREAKDOWN</span><h3>Individual parts.<br><em>One reconstructed assembly.</em></h3><p>Six distinct CATIA V5 component views from the reverse-engineering exercise.</p></div>
-        <div class="activa-components-grid">
-          <figure><img src="assets/activa-component-01.webp" alt="Honda Activa suspension component one"><figcaption>PART 01</figcaption></figure>
-          <figure><img src="assets/activa-component-02.webp" alt="Honda Activa suspension component two"><figcaption>PART 02</figcaption></figure>
-          <figure><img src="assets/activa-component-03.webp" alt="Honda Activa suspension component three"><figcaption>PART 03</figcaption></figure>
-          <figure><img src="assets/activa-component-04.webp" alt="Honda Activa suspension component four"><figcaption>PART 04</figcaption></figure>
-          <figure><img src="assets/activa-component-05.webp" alt="Honda Activa suspension component five"><figcaption>PART 05</figcaption></figure>
-          <figure><img src="assets/activa-component-06.webp" alt="Honda Activa suspension component six"><figcaption>PART 06</figcaption></figure>
-        </div>
-      </section>
+      <section class="activa-parts-showcase" aria-label="Honda Activa suspension assembly and component breakdown">
+  <div class="activa-parts-heading">
+    <span>03A / COMPONENT BREAKDOWN</span>
+    <h3>Individual parts.<br><em>One reconstructed assembly.</em></h3>
+    <p>Assembly first, followed by the distinct components. Related views are grouped into focused carousels.</p>
+  </div>
+  <div class="activa-components-grid">
+    <article class="activa-component-card activa-component-assembly" data-focus-carousel data-interval="4200">
+      <div class="component-image"><img data-focus-image src="assets/activa-parts-collage.webp" alt="Honda Activa suspension assembly and related assembly views"></div>
+      <div class="component-caption"><strong>01 / COMPLETE ASSEMBLY</strong><span data-focus-count>01 / 02</span></div>
+      <div class="component-controls"><button type="button" data-focus-prev aria-label="Previous assembly view">←</button><div class="component-progress"><i data-focus-progress></i></div><button type="button" data-focus-next aria-label="Next assembly view">→</button></div>
+      <div hidden data-focus-slides>
+        <span data-src="assets/activa-parts-collage.webp" data-alt="Honda Activa suspension assembly and related assembly views"></span>
+        <span data-src="assets/activa-assembly.webp" data-alt="Honda Activa complete suspension assembly"></span>
+      </div>
+    </article>
+    <article class="activa-component-card" data-focus-carousel data-interval="3800">
+      <div class="component-image"><img data-focus-image src="assets/activa-component-01.webp" alt="Honda Activa fork bridge component, first view"></div>
+      <div class="component-caption"><strong>02 / FORK BRIDGE</strong><span data-focus-count>01 / 02</span></div>
+      <div class="component-controls"><button type="button" data-focus-prev aria-label="Previous fork bridge view">←</button><div class="component-progress"><i data-focus-progress></i></div><button type="button" data-focus-next aria-label="Next fork bridge view">→</button></div>
+      <div hidden data-focus-slides>
+        <span data-src="assets/activa-component-01.webp" data-alt="Honda Activa fork bridge component, first view"></span>
+        <span data-src="assets/activa-component-02.webp" data-alt="Honda Activa fork bridge component, alternate view"></span>
+      </div>
+    </article>
+    <article class="activa-component-card" data-focus-carousel data-interval="3800">
+      <div class="component-image"><img data-focus-image src="assets/activa-component-03.webp" alt="Honda Activa inner fork component, first view"></div>
+      <div class="component-caption"><strong>03 / INNER FORK COMPONENT</strong><span data-focus-count>01 / 02</span></div>
+      <div class="component-controls"><button type="button" data-focus-prev aria-label="Previous inner fork view">←</button><div class="component-progress"><i data-focus-progress></i></div><button type="button" data-focus-next aria-label="Next inner fork view">→</button></div>
+      <div hidden data-focus-slides>
+        <span data-src="assets/activa-component-03.webp" data-alt="Honda Activa inner fork component, first view"></span>
+        <span data-src="assets/activa-component-04.webp" data-alt="Honda Activa inner fork component, alternate view"></span>
+      </div>
+    </article>
+    <article class="activa-component-card" data-focus-carousel data-interval="3800">
+      <div class="component-image"><img data-focus-image src="assets/activa-component-05.webp" alt="Honda Activa suspension spring"></div>
+      <div class="component-caption"><strong>04 / SPRING</strong><span data-focus-count>01 / 02</span></div>
+      <div class="component-controls"><button type="button" data-focus-prev aria-label="Previous spring view">←</button><div class="component-progress"><i data-focus-progress></i></div><button type="button" data-focus-next aria-label="Next spring view">→</button></div>
+      <div hidden data-focus-slides>
+        <span data-src="assets/activa-component-05.webp" data-alt="Honda Activa suspension spring, full view"></span>
+        <span data-src="assets/activa-component-05.webp" data-alt="Honda Activa suspension spring, enlarged detail" data-zoom="true"></span>
+      </div>
+    </article>
+    <article class="activa-component-card activa-component-solo">
+      <div class="component-image"><img src="assets/activa-component-06.webp" alt="Honda Activa threaded cap with thread detail"></div>
+      <div class="component-caption"><strong>05 / THREADED CAP</strong><span>CATIA V5 MODEL</span></div>
+    </article>
+  </div>
+</section>
 
-      <div class="case-divider"><span>Rotorcraft systems</span><span class="line"></span><span>04 — ALPHA</span></div>
-      <section class="chapter-bridge chapter-bridge-alpha" data-chapter="alpha" aria-label="ALPHA multirotor mechanical systems chapter">
+<section class="chapter-bridge chapter-bridge-alpha" data-chapter="alpha" aria-label="ALPHA multirotor mechanical systems chapter">
         <div class="chapter-bridge-stage">
           <div class="chapter-bridge-art"><img src="assets/alpha-rotor-cover.webp" alt="ALPHA multirotor rotor-division design presentation cover"></div>
           <div class="chapter-bridge-grid" aria-hidden="true"></div>
@@ -263,9 +302,14 @@
           <div class="tags"><span>UAV mechanisms</span><span>Landing gear</span><span>CAD detailing</span><span>Assembly</span></div>
           <p class="support-note">The aircraft and competition effort were team-led; the subsystem descriptions above refer to my own work.</p>
         </div>
-        <div class="case-visual diagram-feature">
-          <img src="assets/alpha-mechanisms-collage.webp" alt="ALPHA landing gear assembly drawing and payload-dropping mechanism component drawing sheet" data-parallax="0.05">
-          <div class="visual-foot"><span>04 / ALPHA MECHANICAL SYSTEMS</span><span>LANDING GEAR + PAYLOAD DROP</span></div>
+        <div class="case-visual diagram-feature alpha-drawing-carousel" data-focus-carousel data-interval="4500">
+          <img data-focus-image src="assets/alpha-drone-drawing.webp" alt="ALPHA multirotor CAD drawing sheet">
+          <div class="visual-foot"><span>04 / ALPHA MECHANICAL SYSTEMS</span><span data-focus-count>01 / 02</span></div>
+          <div class="alpha-drawing-controls"><button type="button" data-focus-prev aria-label="Previous ALPHA drawing">←</button><div class="component-progress"><i data-focus-progress></i></div><button type="button" data-focus-next aria-label="Next ALPHA drawing">→</button></div>
+          <div hidden data-focus-slides>
+            <span data-src="assets/alpha-drone-drawing.webp" data-alt="ALPHA multirotor CAD drawing sheet"></span>
+            <span data-src="assets/alpha-mechanisms-collage.webp" data-alt="ALPHA landing gear and payload-drop mechanism drawing collage"></span>
+          </div>
         </div>
       </article>
       <section class="alpha-evidence" aria-label="ALPHA landing gear and payload-drop evidence">
@@ -291,7 +335,7 @@
               <article data-aircraft-card><div class="aircraft-art art-avalon"><img src="assets/avalon.webp" alt="AVALON Mark II and Mark III Team ARCIS aircraft"><span>MARK II — III</span></div><span class="aircraft-year">2024 / AIAA DBF</span><h3>AVALON</h3><p>Joined after Mark I. Supported assembly, fabrication activities, material procurement and logistics on Mark II and Mark III.</p><b>14th — Technical Design Report</b></article>
               <article data-aircraft-card><div class="aircraft-art art-marut"><img src="assets/marut.webp" alt="MARUT aircraft alongside the SAE Aero Design West 2024 third-place Regular Class report award"><span>REGULAR CLASS</span></div><span class="aircraft-year">2024 / SAE WEST</span><h3>MARUT</h3><p>Contributed to assembly, fabrication support, material procurement and logistics alongside the wider aircraft team.</p><b>3rd — Technical Design Report, Regular Class</b></article>
               <article data-aircraft-card><div class="aircraft-art art-athena"><img src="assets/athena-hero.webp" alt="ATHENA aircraft during field testing"><span>SUBSYSTEM DESIGN</span></div><span class="aircraft-year">2025 / AIAA DBF</span><h3>ATHENA</h3><p>Primary subsystem contributions: landing gear, wingtip pylons and X-1 retention/release mechanism.</p><b>21st — Technical Design Report</b></article>
-              <article class="aircraft-current" data-aircraft-card><div class="aircraft-art art-vayu"><img src="assets/vayu-hero.webp" alt="VAYU aircraft at SAE Aero Design East 2026"><span>VICE-CAPTAIN</span></div><span class="aircraft-year">2026 / SAE EAST</span><h3>VAYU</h3><p>Vice-Captain. Landing-gear design and integration, technical review, operations and team coordination.</p><b>12th — Overall team result</b></article>
+              <article data-aircraft-card><div class="aircraft-art art-vayu"><img src="assets/vayu-hero.webp" alt="VAYU aircraft at SAE Aero Design East 2026"><span>VICE-CAPTAIN</span></div><span class="aircraft-year">2026 / SAE EAST</span><h3>VAYU</h3><p>Vice-Captain. Landing-gear design and integration, technical review, operations and team coordination.</p><b>12th — Overall team result</b></article>
               <article data-aircraft-card><div class="aircraft-art art-alpha aircraft-art--drawing"><img src="assets/alpha-rotor-cover.webp" alt="ALPHA multirotor rotor-division design presentation cover"><span>ROTOR DIVISION</span></div><span class="aircraft-year">2024 / AEROTHON</span><h3>ALPHA</h3><p>Rotor Division. Designed the landing gear and payload-dropping mechanism; supported drawings and build fit-checks.</p><b>Mechanical subsystem design</b></article>
               </div></div>
             <div class="aircraft-stage-foot"><span>SCROLL TO TRAVEL THROUGH THE ARCHIVE</span><div class="aircraft-progress"><i id="aircraft-progress-fill"></i></div><span>05 AIRFRAMES</span></div>

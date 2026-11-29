@@ -1429,3 +1429,96 @@ body{background:var(--v5-paper);color:var(--v5-ink)}
   .cinematic-journey.cinematic-single .journey-scene{position:relative;inset:auto;min-height:720px;opacity:1!important}
   .cinematic-journey.cinematic-single .journey-scene-copy{opacity:1!important;transform:none!important}
 }
+
+/* Focused 29 Nov 2026 image/layout corrections. */
+.hero.hero-fullbleed{width:100vw!important;max-width:none!important;height:calc(100svh - 78px)!important;min-height:560px!important;max-height:none!important;margin:0 calc((100% - 100vw)/2)!important;overflow:hidden!important;background:#d9e1df!important}
+.hero-fullbleed .hero-background{display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:center 50%!important;filter:none!important;transform:none!important;image-rendering:auto}
+.hero-fullbleed .hero-background-wash{background:linear-gradient(180deg,rgba(245,247,243,.24) 0%,rgba(245,247,243,.08) 23%,transparent 48%,rgba(8,20,28,.14) 100%)!important}
+.hero-fullbleed .hero-copy{top:3.5%!important;left:50%!important;right:auto!important;translate:-50% 0!important;width:min(760px,86vw)!important;padding:0!important;text-align:center!important}
+.hero-fullbleed .hero-copy h1{font-size:clamp(34px,4.2vw,56px)!important;color:#172c38!important;text-shadow:0 1px 12px rgba(255,255,255,.42)}
+.hero-fullbleed .hero-copy .hero-intro{max-width:700px!important;color:#243c48!important;text-shadow:0 1px 12px rgba(255,255,255,.42)}
+@media(max-width:680px){.hero.hero-fullbleed{height:calc(100svh - 68px)!important;min-height:540px!important}.hero-fullbleed .hero-copy{top:3%!important;width:92vw!important}.hero-fullbleed .hero-copy h1{font-size:clamp(31px,8.5vw,44px)!important}.hero-fullbleed .hero-copy .hero-intro{font-size:10px!important;max-width:95%!important}}
+
+/* Field Study 02: expand ATHENA image full frame, leave left-side flag clear. */
+.cinematic-single-athena .journey-scene-image{object-fit:cover!important;object-position:40% center!important;filter:none!important;transform:scale(var(--scene-scale,1.075))!important}
+.cinematic-single-athena .journey-scene-shade{background:linear-gradient(270deg,rgba(7,22,32,.88) 0%,rgba(7,22,32,.68) 28%,rgba(7,22,32,.18) 55%,rgba(7,22,32,0) 78%)!important}
+.cinematic-single-athena .journey-scene-copy{left:auto!important;right:clamp(24px,5vw,78px)!important;top:50%!important;translate:0 -45%!important;width:min(39vw,510px)!important;max-width:510px!important;padding:22px 24px;background:linear-gradient(135deg,rgba(10,29,41,.86),rgba(10,29,41,.62));border-left:2px solid #9abfc1;backdrop-filter:blur(7px)}
+.cinematic-single-athena .journey-scene-copy h2{font-size:clamp(38px,5vw,72px)!important}
+.cinematic-single-athena .journey-scene-copy>p:not(.journey-kicker){max-width:420px!important}
+@media(max-width:700px){.cinematic-single-athena .journey-scene-copy{left:14px!important;right:14px!important;top:auto!important;bottom:10%!important;translate:0 0!important;width:auto!important}.cinematic-single-athena .journey-scene-shade{background:linear-gradient(180deg,rgba(7,22,32,.02),rgba(7,22,32,.18) 40%,rgba(7,22,32,.90) 76%)!important}}
+
+/* ATHENA ending: separate full-screen image with the whole source photograph in frame. */
+.cinematic-single-athena-finale{height:125svh!important;width:100vw!important;margin:0 calc((100% - 100vw)/2)!important;background:#142d3b!important}
+.cinematic-single-athena-finale .cinematic-journey-stage{position:sticky!important;top:0!important;height:100svh!important;min-height:580px!important;background:#142d3b!important}
+.cinematic-single-athena-finale .journey-scene{position:absolute;inset:0;opacity:1!important}
+.cinematic-single-athena-finale .journey-scene-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain!important;object-position:center!important;transform:none!important;background:#142d3b}
+.cinematic-single-athena-finale .journey-scene-shade{background:linear-gradient(0deg,rgba(8,22,31,.22),transparent 32%)}
+.cinematic-single-athena-finale .journey-scene-meta{position:absolute;top:auto;bottom:25px;left:clamp(20px,4vw,60px);right:clamp(20px,4vw,60px);color:#f4f3ed}
+@media(max-width:700px){.cinematic-single-athena-finale{height:110svh!important}}
+
+/* Chapter 03 Activa: full-screen assembly photo, copy at left and image on the right. */
+.chapter-bridge-activa{height:180svh!important;background:#172f40!important;color:#f4f3ec!important}
+.chapter-bridge-activa .chapter-bridge-stage{position:sticky!important;top:0!important;height:100svh!important;min-height:580px!important;background:#172f40!important}
+.chapter-bridge-activa .chapter-bridge-art{position:absolute!important;inset:0!important;right:auto!important;top:0!important;width:100%!important;height:100%!important;border:0!important;background:#edf0e9!important;box-shadow:none!important;padding:0!important;opacity:var(--chapter-art-opacity,.42);transform:scale(var(--chapter-scale,1.12))}
+.chapter-bridge-activa .chapter-bridge-art img{position:absolute!important;right:0!important;left:auto!important;top:0!important;width:72%!important;height:100%!important;padding:2vh 3vw!important;object-fit:contain!important;object-position:center!important;background:#edf0e9!important}
+.chapter-bridge-activa .chapter-bridge-stage:after{content:"";position:absolute;z-index:2;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(6,19,30,var(--chapter-darkness,.16)) 0%,rgba(6,19,30,.24) 38%,rgba(6,19,30,.06) 76%,transparent 100%)}
+.chapter-bridge-activa .chapter-bridge-meta{z-index:4;color:#f3f3ed;text-shadow:0 1px 7px #091b27}
+.chapter-bridge-activa .chapter-bridge-copy{left:clamp(22px,5vw,76px)!important;right:auto!important;top:25%!important;translate:0 0!important;max-width:min(38vw,500px)!important;padding:20px 23px!important;background:rgba(9,27,40,.78);border-left:2px solid #abc9c2;backdrop-filter:blur(8px);z-index:4}
+.chapter-bridge-activa .chapter-bridge-copy h2{color:#f7f5ee!important;font-size:clamp(35px,4.7vw,64px)!important}
+.chapter-bridge-activa .chapter-bridge-copy h2 em{color:#b9d1cb!important}
+.chapter-bridge-activa .chapter-bridge-copy>p:not(.chapter-bridge-kicker){color:#d8e4df!important}
+.chapter-bridge-activa .chapter-bridge-kicker{color:#b9d1cb!important}
+.chapter-bridge-activa .chapter-bridge-steps{z-index:4;left:clamp(22px,5vw,76px)!important;right:auto!important;bottom:36px!important}
+.chapter-bridge-activa .chapter-bridge-steps span{color:#e0eae5!important;border-color:#9cbdb5!important}
+.chapter-bridge-activa .chapter-bridge-index{z-index:4;color:#e0eae5!important}
+.chapter-bridge-activa .chapter-bridge-index b{color:#f3f4ed!important}
+@media(max-width:700px){.chapter-bridge-activa{height:155svh!important}.chapter-bridge-activa .chapter-bridge-art img{left:0!important;right:0!important;width:100%!important;object-fit:contain!important;opacity:.82}.chapter-bridge-activa .chapter-bridge-stage:after{background:linear-gradient(180deg,rgba(6,19,30,.05),rgba(6,19,30,.32) 42%,rgba(6,19,30,.88) 100%)}.chapter-bridge-activa .chapter-bridge-copy{left:14px!important;right:14px!important;top:auto!important;bottom:17%!important;max-width:none!important;padding:16px 18px!important}.chapter-bridge-activa .chapter-bridge-steps{left:14px!important;right:14px!important;bottom:24px!important}}
+
+/* Keep the Honda Activa assembly's lower end visible. */
+.case-activa .case-visual{height:clamp(330px,44vw,540px)!important;min-height:330px!important;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#202b54}
+.case-activa .case-visual img{display:block;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;background:#202b54}
+
+/* Activa five-group layout and slideshow controls. */
+.activa-parts-showcase{padding-top:54px!important;padding-bottom:88px!important}
+.activa-parts-showcase .activa-components-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important}
+.activa-component-card{min-width:0;background:#fbfcfa;border:1px solid #d6dfd7;padding:10px;box-shadow:0 14px 34px rgba(24,48,57,.07);overflow:hidden}
+.activa-component-assembly{grid-column:1/-1}
+.component-image{height:clamp(220px,24vw,330px);display:flex;align-items:center;justify-content:center;background:#eef0e9;overflow:hidden}
+.activa-component-assembly .component-image{height:clamp(300px,34vw,430px)}
+.component-image img{display:block;width:100%;height:100%;object-fit:contain!important;padding:8px;background:#eef0e9}
+.component-caption{display:flex;justify-content:space-between;gap:12px;padding:13px 3px 10px;color:#526c72;font:8px "DM Mono",monospace;letter-spacing:.1em}
+.component-controls,.alpha-drawing-controls{display:flex;align-items:center;gap:12px;padding:0 3px 3px}
+.component-controls button,.alpha-drawing-controls button{width:32px;height:30px;border:1px solid #cad7d3;background:#f7f5ee;color:#254c60;cursor:pointer}
+.component-progress{height:2px;flex:1;background:#dce4dd;overflow:hidden}
+.component-progress i{display:block;height:100%;width:0;background:#285f8b;transition:width .25s}
+.activa-component-solo .component-caption{padding-bottom:13px}
+@media(max-width:700px){.activa-parts-showcase .activa-components-grid{grid-template-columns:1fr!important}.activa-component-assembly{grid-column:auto}.component-image{height:240px}.activa-component-assembly .component-image{height:270px}}
+
+/* Chapter 04 ALPHA: full-screen design image, with the lettering masked out of the left margin. */
+.chapter-bridge-alpha{height:180svh!important;background:#f4f4ef!important;color:#182f3d!important}
+.chapter-bridge-alpha .chapter-bridge-stage{position:sticky!important;top:0!important;height:100svh!important;min-height:580px!important;background:#f4f4ef!important}
+.chapter-bridge-alpha .chapter-bridge-art{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;right:auto!important;top:0!important;border:0!important;background:#f4f4ef!important;box-shadow:none!important;padding:0!important;opacity:var(--chapter-art-opacity,.42);transform:scale(var(--chapter-scale,1.12))}
+.chapter-bridge-alpha .chapter-bridge-art img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:0!important;object-fit:contain!important;object-position:center!important;background:#f4f4ef!important}
+.chapter-bridge-alpha .chapter-bridge-art:after{content:"";position:absolute;z-index:2;left:0;top:39%;width:15%;height:17%;background:#f4f4ef;pointer-events:none}
+.chapter-bridge-alpha .chapter-bridge-stage:after{content:"";position:absolute;z-index:2;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(7,25,38,var(--chapter-darkness,.12)) 0%,rgba(7,25,38,.18) 32%,rgba(7,25,38,.02) 74%,transparent 100%)}
+.chapter-bridge-alpha .chapter-bridge-copy{left:clamp(22px,5vw,74px)!important;right:auto!important;top:34%!important;translate:0 0!important;max-width:min(38vw,490px)!important;padding:22px 24px!important;background:rgba(247,248,244,.88);border-left:2px solid #467b83;backdrop-filter:blur(8px);z-index:4}
+.chapter-bridge-alpha .chapter-bridge-copy h2{color:#182f3d!important;font-size:clamp(34px,4.3vw,58px)!important}
+.chapter-bridge-alpha .chapter-bridge-copy h2 em{color:#386e85!important}
+.chapter-bridge-alpha .chapter-bridge-copy>p:not(.chapter-bridge-kicker){color:#526a73!important}
+.chapter-bridge-alpha .chapter-bridge-kicker{color:#386e85!important}
+.chapter-bridge-alpha .chapter-bridge-steps span{color:#284a5b!important;border-color:#71949a!important}
+.chapter-bridge-alpha .chapter-bridge-index{color:#284a5b!important}
+.chapter-bridge-alpha .chapter-bridge-index b{color:#182f3d!important}
+@media(max-width:700px){.chapter-bridge-alpha{height:155svh!important}.chapter-bridge-alpha .chapter-bridge-art img{object-fit:contain!important}.chapter-bridge-alpha .chapter-bridge-copy{left:14px!important;right:14px!important;top:auto!important;bottom:17%!important;max-width:none!important;padding:16px 18px!important}.chapter-bridge-alpha .chapter-bridge-copy h2{font-size:clamp(33px,9vw,49px)!important}}
+
+/* ALPHA design sheets: larger, navigable slideshow. */
+.alpha-drawing-carousel{display:flex;flex-direction:column;justify-content:space-between;background:#f1f3f1!important;min-height:420px!important;padding:10px}
+.alpha-drawing-carousel>[data-focus-image]{display:block;width:100%!important;height:clamp(290px,36vw,470px)!important;object-fit:contain!important;object-position:center!important;background:#f1f3f1;padding:8px}
+.alpha-drawing-carousel .visual-foot{position:static!important;display:flex;justify-content:space-between;gap:12px;padding:10px 3px 6px!important;color:#60757c!important}
+.alpha-drawing-carousel .alpha-drawing-controls{padding:2px 3px 5px}
+@media(max-width:700px){.alpha-drawing-carousel{min-height:340px!important}.alpha-drawing-carousel>[data-focus-image]{height:300px!important}}
+
+/* Normalise VAYU's archive card to match the other aircraft. */
+.aircraft-list article.aircraft-current{background:transparent!important;border-color:var(--v5-line)!important;box-shadow:none!important;transform:none!important}
+.aircraft-list article.aircraft-current .aircraft-art{border-color:transparent!important;filter:none!important}
+.activa-component-card .component-image{position:relative}.activa-component-card img.detail-zoom{transform:scale(1.6)!important;object-fit:contain!important}

@@ -171,6 +171,7 @@
       stage.style.setProperty("--chapter-copy-y", ((1 - reveal) * 30).toFixed(1) + "px");
       stage.style.setProperty("--chapter-step-opacity", smooth(.35,.68,p).toFixed(3));
       stage.style.setProperty("--chapter-step-y", ((1 - smooth(.35,.68,p)) * 12).toFixed(1) + "px");
+      stage.style.setProperty("--chapter-darkness",(.08+.54*smooth(.02,.82,p)).toFixed(3));
     });
     chapterQueued = false;
   };
@@ -347,3 +348,35 @@
   galleryLightboxClose?.addEventListener("click", closeGalleryLightbox);
   galleryLightbox?.addEventListener("click", event => { if (event.target === galleryLightbox) closeGalleryLightbox(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape") closeGalleryLightbox(); });
+
+/* Focused image carousels for Activa component groups and ALPHA drawing sheets. */
+(() => {
+  const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
+  document.querySelectorAll("[data-focus-carousel]").forEach(card => {
+    const image=card.querySelector("[data-focus-image]");
+    const slides=[...card.querySelectorAll("[data-focus-slides] [data-src]")];
+    const count=card.querySelector("[data-focus-count]");
+    const progress=card.querySelector("[data-focus-progress]");
+    const previous=card.querySelector("[data-focus-prev]");
+    const next=card.querySelector("[data-focus-next]");
+    if(!image||slides.length<2)return;
+    let index=0,timer=0;
+    const show=n=>{
+      index=(n+slides.length)%slides.length;
+      const item=slides[index];
+      image.src=item.dataset.src;
+      image.alt=item.dataset.alt||"";
+      image.classList.toggle("detail-zoom",item.dataset.zoom==="true");
+      if(count)count.textContent=String(index+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0");
+      if(progress)progress.style.width=((index+1)/slides.length*100)+"%";
+    };
+    const stop=()=>{if(timer)clearInterval(timer);timer=0;};
+    const start=()=>{if(reduced||document.hidden)return;stop();timer=setInterval(()=>show(index+1),Number(card.dataset.interval)||4000);};
+    previous?.addEventListener("click",()=>{show(index-1);start();});
+    next?.addEventListener("click",()=>{show(index+1);start();});
+    card.addEventListener("mouseenter",stop);card.addEventListener("mouseleave",start);
+    card.addEventListener("focusin",stop);card.addEventListener("focusout",start);
+    document.addEventListener("visibilitychange",()=>document.hidden?stop():start());
+    show(0);start();
+  });
+})();
