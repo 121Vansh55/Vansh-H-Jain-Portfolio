@@ -335,3 +335,32 @@
     start();
   });
 })();
+
+  // Separate gallery page: accessible image lightbox.
+  const galleryLightbox = $("#gallery-lightbox");
+  const galleryLightboxImage = $("#gallery-lightbox-image");
+  const galleryLightboxCaption = $("#gallery-lightbox-caption");
+  const galleryLightboxClose = $("#gallery-lightbox-close");
+  let galleryLastFocus = null;
+  const closeGalleryLightbox = () => {
+    if (!galleryLightbox) return;
+    galleryLightbox.classList.remove("open");
+    galleryLightbox.setAttribute("aria-hidden", "true");
+    if (galleryLightboxImage) galleryLightboxImage.src = "";
+    document.body.classList.remove("lightbox-open");
+    galleryLastFocus?.focus?.();
+  };
+  $$("[data-gallery-open]").forEach(button => button.addEventListener("click", () => {
+    if (!galleryLightbox || !galleryLightboxImage) return;
+    galleryLastFocus = document.activeElement;
+    galleryLightboxImage.src = button.dataset.full || button.querySelector("img")?.src || "";
+    galleryLightboxImage.alt = button.querySelector("img")?.alt || "";
+    if (galleryLightboxCaption) galleryLightboxCaption.textContent = button.dataset.caption || "";
+    galleryLightbox.classList.add("open");
+    galleryLightbox.setAttribute("aria-hidden", "false");
+    document.body.classList.add("lightbox-open");
+    galleryLightboxClose?.focus();
+  }));
+  galleryLightboxClose?.addEventListener("click", closeGalleryLightbox);
+  galleryLightbox?.addEventListener("click", event => { if (event.target === galleryLightbox) closeGalleryLightbox(); });
+  document.addEventListener("keydown", event => { if (event.key === "Escape") closeGalleryLightbox(); });
