@@ -346,6 +346,30 @@
     document.body.classList.add("lightbox-open");
     galleryLightboxClose?.focus();
   }));
+  // Activa views and drawing sheets open in the same lightbox.
+  $$(".component-image[role=button]").forEach(box => {
+    const open = () => {
+      const picture = box.querySelector("img");
+      if (!galleryLightbox || !galleryLightboxImage || !picture) return;
+      galleryLastFocus = box;
+      galleryLightboxImage.src = picture.getAttribute("src");
+      galleryLightboxImage.alt = picture.alt;
+      if (galleryLightboxCaption) {
+        const link = document.createElement("a");
+        link.href = picture.getAttribute("src"); link.target = "_blank"; link.rel = "noopener";
+        link.textContent = "Open full size ↗";
+        galleryLightboxCaption.replaceChildren(picture.alt + " · ", link);
+      }
+      galleryLightbox.classList.add("open");
+      galleryLightbox.setAttribute("aria-hidden", "false");
+      document.body.classList.add("lightbox-open");
+      galleryLightboxClose?.focus();
+    };
+    box.addEventListener("click", open);
+    box.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); open(); }
+    });
+  });
   galleryLightboxClose?.addEventListener("click", closeGalleryLightbox);
   galleryLightbox?.addEventListener("click", event => { if (event.target === galleryLightbox) closeGalleryLightbox(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape") closeGalleryLightbox(); });
@@ -368,7 +392,7 @@
       const item=slides[index];
       image.src=item.dataset.src;
       image.alt=item.dataset.alt||"";
-      image.classList.toggle("is-small",item.dataset.small==="true");
+      image.classList.toggle("is-drawing",item.dataset.drawing==="true");
       if(count)count.textContent=String(index+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0");
       if(progress)progress.style.width=((index+1)/slides.length*100)+"%";
     };

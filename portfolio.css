@@ -1437,11 +1437,18 @@ body{background:var(--v5-paper);color:var(--v5-ink)}
 .component-progress i{display:block;height:100%;width:0;background:#285f8b;transition:width .25s}
 .activa-component-solo .component-caption{padding-bottom:13px}
 @media(max-width:700px){.activa-parts-showcase .activa-components-grid{grid-template-columns:1fr!important}.activa-component-assembly{grid-column:auto}.component-image{height:240px}.activa-component-assembly .component-image{height:270px}}
+@media(max-width:700px){.activa-parts-showcase .activa-component-assembly{grid-column:auto}.activa-component-assembly .component-image{height:270px}}
 
 /* Normalise VAYU's archive card to match the other aircraft. */
 .aircraft-list article.aircraft-current{background:transparent!important;border-color:var(--v5-line)!important;box-shadow:none!important;transform:none!important}
 .aircraft-list article.aircraft-current .aircraft-art{border-color:transparent!important;filter:none!important}
-.component-image img.is-small{max-width:620px;max-height:100%}
+.activa-component-assembly .component-image{height:clamp(300px,36vw,520px)}
+.component-image[role=button]{position:relative;cursor:zoom-in}
+.component-image[role=button]::after{content:"ENLARGE ⤢";position:absolute;right:8px;bottom:8px;padding:6px 8px;background:rgba(10,29,41,.82);color:#f4f3ed;font:8px "DM Mono",monospace;letter-spacing:.12em;pointer-events:none}
+.component-image[role=button]:focus-visible{outline:2px solid #285f8b;outline-offset:2px}
+.component-image img.is-drawing{background:#fff;padding:0}
+.component-image:has(img.is-drawing){background:#fff}
+.gallery-lightbox figcaption a{color:inherit;text-decoration:underline}
 
 /* Full-bleed chapters, including those nested inside the centred work column. */
 :root{--bar:78px}
@@ -1471,19 +1478,29 @@ main{overflow-x:clip}
   .hero-fullbleed .hero-background-wash{display:none}
 }
 
-/* Field Study 02: edge-to-edge ATHENA; flag and aircraft nose stay clear, copy sits high on the right. */
-.cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-image{object-position:center 72%}
-.cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-shade{background:linear-gradient(270deg,rgba(7,22,32,.42) 0%,rgba(7,22,32,.12) 30%,transparent 46%),linear-gradient(0deg,rgba(7,22,32,.3),transparent 20%)}
-.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy{left:auto;right:clamp(16px,2.2vw,44px);top:96px;bottom:auto;translate:0 0;width:min(31vw,450px);padding:min(2.4vh,22px) 22px;background:rgba(10,29,41,.84);border-left:2px solid #9abfc1}
-.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy .journey-kicker{margin:0;font-size:8px}
-.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy h2{font-size:clamp(25px,min(2.7vw,4.4vh),46px);line-height:1.04;letter-spacing:-.06em;margin:1.2vh 0}
-.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy>p:not(.journey-kicker){margin:0;font-size:clamp(10px,1.45vh,13px);line-height:1.6}
-.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy a{margin-top:1.2vh}
+/* Field Study 02: full-screen runway photograph with open text, continuing the VAYU treatment. */
+.cinematic-journey.cinematic-single.cinematic-single-athena .cinematic-journey-stage{top:var(--bar);height:calc(100svh - var(--bar));min-height:0;overflow:hidden}
+.cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-image{object-position:center 14%;transform-origin:50% 12%}
+.cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-shade{background:linear-gradient(38deg,rgba(8,24,35,.92) 0%,rgba(8,24,35,.76) 24%,rgba(8,24,35,.28) 42%,transparent 56%),linear-gradient(180deg,rgba(8,24,35,.5),transparent 13%)}
+.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-meta{top:18px;color:#f1f3ee}
+.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy{left:clamp(24px,4.5vw,82px);right:auto;top:auto;bottom:clamp(18px,4.5vh,60px);translate:0 0;width:min(33vw,540px)}
+.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy .journey-kicker{margin:0;color:#d5e5e0}
+.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy h2{font-size:clamp(28px,min(3.7vw,6.2vh),76px);line-height:.98;letter-spacing:-.075em;margin:1.8vh 0;text-shadow:0 2px 18px rgba(4,15,23,.55)}
+.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy>p:not(.journey-kicker){max-width:460px;margin:0;font-size:clamp(11px,1.6vh,14px);line-height:1.7;color:#e6eeeb;text-shadow:0 1px 10px rgba(4,15,23,.8)}
+.cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy a{margin-top:1.6vh}
 @media(max-width:900px) and (orientation:portrait),(max-aspect-ratio:5/4){
-  .cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-image{inset:80px 0 auto;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
-  .cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-shade{background:none}
-  .cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy{left:16px;right:16px;top:calc(96px + 75vw);bottom:auto;width:auto;padding:16px 18px}
-  .cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy h2{font-size:clamp(28px,7.4vw,46px)}
+  .cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-image{inset:0 auto auto -4%;width:112%;height:auto;aspect-ratio:3/2;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}
+  .cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-shade{background:linear-gradient(180deg,rgba(8,24,35,.45),transparent 8%)}
+  .cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy{left:22px;right:22px;top:calc(74.7vw + 14px);bottom:auto;width:auto}
+  .cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy h2{font-size:clamp(30px,min(10vw,6.4vh),66px)}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy{width:36vw;bottom:10px}
+  .cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy h2{font-size:23px;margin:7px 0}
+  .cinematic-journey.cinematic-single-athena .journey-scene-athena .journey-scene-copy>p:not(.journey-kicker){font-size:10px;line-height:1.5}
+}
+@media(prefers-reduced-motion:reduce){
+  .cinematic-journey.cinematic-single.cinematic-single-athena .cinematic-journey-stage{position:relative;top:auto;height:calc(100svh - var(--bar));min-height:640px}
 }
 
 /* ATHENA ending: full-screen photograph, framed low so the whole aircraft stays visible. */
@@ -1501,7 +1518,6 @@ main{overflow-x:clip}
 
 /* Very wide screens: narrow the photograph slightly so the face, flag and wheels all stay in frame. */
 @media(min-aspect-ratio:19/10){
-  .cinematic-journey.cinematic-single .journey-scene-athena .journey-scene-image{left:50%;right:auto;translate:-50% 0;width:min(100%,calc((100svh - var(--bar)) * 2.15));-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
   .cinematic-journey.cinematic-single.cinematic-single-athena-finale .journey-scene-image{left:50%;right:auto;translate:-50% 0;width:min(100%,calc((100svh - var(--bar)) * 2.08));object-position:center 80%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
 }
 
@@ -1555,3 +1571,16 @@ main{overflow-x:clip}
 .alpha-drawing-carousel .visual-foot{position:static;display:flex;justify-content:space-between;gap:12px;padding:10px 3px 6px;color:#60757c}
 .alpha-drawing-carousel .alpha-drawing-controls{padding:2px 3px 5px}
 @media(max-width:700px){.case-alpha .alpha-drawing-carousel>[data-focus-image],.case-alpha .alpha-drawing-carousel:hover>[data-focus-image]{height:min(105vw,520px)}}
+
+/* Gallery: category links, and whole-sheet previews for CAD and drawings. */
+.gallery-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.gallery-jump a{display:inline-flex;gap:10px;align-items:center;padding:10px 13px;border:1px solid #cfd9d3;background:#fffdf8;color:#223845;font:600 11px "DM Sans",sans-serif;text-decoration:none}
+.gallery-jump a span{font:8px "DM Mono",monospace;color:#6d8084}
+.gallery-jump a:hover,.gallery-jump a:focus-visible{border-color:#285f8b;color:#285f8b}
+.gallery-category{scroll-margin-top:96px}
+.gallery-card.gallery-card-sheet img{object-fit:contain;background:#fff}
+.gallery-card-copy span{max-width:58%}
+
+/* Lightbox: keep the picture and caption inside narrow screens. */
+.gallery-lightbox{grid-template-columns:minmax(0,1fr)}
+.gallery-lightbox figure{margin:0;max-width:100%;text-align:center}
