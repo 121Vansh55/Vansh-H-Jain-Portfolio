@@ -1597,3 +1597,30 @@ main{overflow-x:clip}
 @media(max-height:480px) and (orientation:landscape){
   .cinematic-journey.cinematic-single-vayu .journey-scene-copy .journey-kicker{display:none}
 }
+
+/* Photo location labels. */
+.photo-place{margin:0;padding:7px 10px;background:rgba(8,24,35,.74);color:#f4f3ed;font:500 9px/1.5 "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.hero-fullbleed .hero-place{position:absolute;z-index:2;right:clamp(22px,3.6vw,70px);bottom:58px;max-width:calc(100% - 44px)}
+.journey-scene .journey-place{position:absolute;z-index:4;right:clamp(24px,5vw,78px);bottom:76px}
+@media(max-width:900px) and (orientation:portrait),(max-aspect-ratio:5/4){
+  .journey-scene.journey-scene-vayu .journey-place{left:23px;right:auto;top:auto;bottom:calc(13% - 46px)}
+  .journey-scene-athena .journey-place{left:22px;right:auto;top:calc(74.7vw - 30px);bottom:auto}
+}
+.cinematic-journey.cinematic-single-athena-finale .journey-scene-meta{align-items:flex-end}
+.carousel-place{width:max-content;max-width:100%;margin:8px auto 2px}
+
+/* Aircraft cards: location label on the photograph, and the ATHENA Mark I / Mark II slideshow. */
+.aircraft-list .aircraft-art p.card-place{position:absolute;z-index:2;left:12px;bottom:12px;max-width:calc(100% - 24px);margin:0;color:#f4f3ed;font-size:9px;line-height:1.5}
+.aircraft-art--slides .art-backdrop,.aircraft-list article:hover .aircraft-art--slides .art-backdrop{filter:blur(18px) brightness(.8)!important;transform:scale(1.15)}
+.aircraft-art--slides .art-photo,.aircraft-list article:hover .aircraft-art--slides .art-photo{object-fit:contain;transform:none}
+.art-controls{position:absolute;z-index:2;top:11px;right:12px;display:flex;align-items:center;gap:8px;padding:4px;background:#f5f1e8e8;color:#416777;font:8px "DM Mono",monospace;letter-spacing:.1em}
+.art-controls em{font-style:normal}
+.art-controls button{width:26px;height:22px;border:1px solid #cad7d3;background:#f7f5ee;color:#254c60;cursor:pointer;font-size:12px;line-height:1}
+.art-controls button:hover{background:#203a49;color:#f5f2ea}
+
+/* Gallery: photographs sit under their category only; a label appears where a location applies. */
+.gallery-card{display:flex;flex-direction:column;justify-content:flex-start}
+.gallery-card img{width:100%}
+.gallery-card-place{display:block;padding:11px 14px;color:#445f69;font:500 9px/1.5 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:680px){.gallery-card-place{padding:9px 10px;font-size:8px;letter-spacing:.05em}}
+@media(max-width:560px){.aircraft-list .aircraft-art--slides p.card-place{left:6px;bottom:5px;max-width:calc(100% - 12px);padding:5px 7px;font-size:8px;letter-spacing:.03em}}

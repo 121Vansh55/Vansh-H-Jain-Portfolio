@@ -289,12 +289,14 @@
     const counter = $("[data-carousel-count]", gallery);
     const progress = $("[data-carousel-progress]", gallery);
     if (!img || slideNodes.length < 2) return;
-    const slides = slideNodes.map(node => ({src:node.dataset.src,alt:node.dataset.alt || ""}));
+    const slides = slideNodes.map(node => ({src:node.dataset.src,alt:node.dataset.alt || "",place:node.dataset.place || ""}));
+    const place = $("[data-carousel-place]", gallery);
     let current = 0, timer = 0, paused = false;
     const interval = Math.max(2200, Number(gallery.dataset.interval) || 3200);
     const show = index => {
       current = (index + slides.length) % slides.length;
       const slide = slides[current];
+      if (place) { if (slide.place) place.textContent = slide.place; place.style.visibility = slide.place ? "visible" : "hidden"; }
       if (img.getAttribute("src") !== slide.src) {
         const preload = new Image();
         preload.onload = () => { img.src = slide.src; img.alt = slide.alt; };
@@ -385,6 +387,8 @@
     const progress=card.querySelector("[data-focus-progress]");
     const previous=card.querySelector("[data-focus-prev]");
     const next=card.querySelector("[data-focus-next]");
+    const label=card.querySelector("[data-focus-label]");
+    const backdrop=card.querySelector("[data-focus-backdrop]");
     if(!image||slides.length<2)return;
     let index=0,timer=0,visible=!("IntersectionObserver" in window);
     const show=n=>{
@@ -392,6 +396,8 @@
       const item=slides[index];
       image.src=item.dataset.src;
       image.alt=item.dataset.alt||"";
+      if(label)label.textContent=item.dataset.label||"";
+      if(backdrop)backdrop.src=item.dataset.src;
       image.classList.toggle("is-drawing",item.dataset.drawing==="true");
       if(count)count.textContent=String(index+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0");
       if(progress)progress.style.width=((index+1)/slides.length*100)+"%";
