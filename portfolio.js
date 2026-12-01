@@ -386,7 +386,7 @@
     const previous=card.querySelector("[data-focus-prev]");
     const next=card.querySelector("[data-focus-next]");
     if(!image||slides.length<2)return;
-    let index=0,timer=0;
+    let index=0,timer=0,visible=!("IntersectionObserver" in window);
     const show=n=>{
       index=(n+slides.length)%slides.length;
       const item=slides[index];
@@ -397,12 +397,18 @@
       if(progress)progress.style.width=((index+1)/slides.length*100)+"%";
     };
     const stop=()=>{if(timer)clearInterval(timer);timer=0;};
-    const start=()=>{if(reduced||document.hidden)return;stop();timer=setInterval(()=>show(index+1),Number(card.dataset.interval)||4000);};
+    const start=()=>{if(reduced||document.hidden||!visible)return;stop();timer=setInterval(()=>show(index+1),Number(card.dataset.interval)||4000);};
     previous?.addEventListener("click",()=>{show(index-1);start();});
     next?.addEventListener("click",()=>{show(index+1);start();});
     card.addEventListener("mouseenter",stop);card.addEventListener("mouseleave",start);
     card.addEventListener("focusin",stop);card.addEventListener("focusout",start);
     document.addEventListener("visibilitychange",()=>document.hidden?stop():start());
     show(0);start();
+    if("IntersectionObserver" in window){
+      new IntersectionObserver(([entry])=>{
+        if(entry.intersectionRatio>=.35){if(!visible){visible=true;start();}}
+        else if(!entry.isIntersecting){visible=false;stop();show(0);}
+      },{threshold:[0,.35]}).observe(card);
+    }
   });
 })();
